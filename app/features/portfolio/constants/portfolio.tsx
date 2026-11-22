@@ -36,4 +36,11 @@ export const PORTFOLIO_DATA: IPortfolioData[] = [
     height: 220,
     href: "https://yaek-bin.vercel.app/",
   },
+  {
+    imageSrc: "/product/gamemath-thumbnail.avif",
+    altText: "gamemath",
+    width: 315,
+    height: 220,
+    href: "https://game-mathemstics.onrender.com/",
+  },
 ];
