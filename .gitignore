@@ -45,3 +45,4 @@ next-env.d.ts
 .infisical.json
 bun.lockb
 .infisical.yaml
+AGENTS.md
