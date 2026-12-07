@@ -12,73 +12,70 @@ export const EXPERIENCE_DATA: IExperience = {
   data: [
     {
       company: "Kos Design Co., Ltd.",
-      duration: "JUNE 2022 - PRESENT",
+      duration: "JUNE 2022 - SEPTEMBER 2026",
       detail: [
         {
-          task: "Developed CMS websites for various clients, such as King Power Mahanakhon, BDMS, Viriyah Insurance, Naraya, Monsoon Wind Asia and many others.",
+          task: `Developed CMS-based websites for various clients, including King Power Mahanakhon, BDMS, Viriyah Insurance, Naraya, Monsoon Wind Asia, and others.`,
         },
         {
-          task: "Optimize the website for SEO to achieve a perfect score of 100.",
+          task: `Designed and developed email templates for professional business
+communication.`,
         },
         {
-          task: "Develop email templates for business correspondence.",
+          task: `Developed a unified AI prompt platform integrating Claude, Gemini,
+and ChatGPT.`,
         },
         {
-          task: "Experienced in building agency websites using Concrete CMS (PHP).",
+          task: `Enhanced website capabilities with Service Workers, Progressive
+Web App (PWA) features, and SEO optimization (score of 100/100).`,
         },
         {
-          task: "Skilled in creating and customizing Concrete CMS blocks for specialized or project-specific functionality.",
+          task: `Implemented wallet-based authentication using MetaMask and
+NextAuth.js.`,
         },
         {
-          task: "Built a unified AI prompt tool integrating Claude, Gemini, and Chat-GPT.",
+          task: `Developed gamified reward features for cryptocurrency deposit and
+withdrawal transactions.`,
         },
         {
-          task: "Developed a login system using MetaMask and Next-Auth.",
+          task: `Integrated MetaMask cryptocurrency wallets with the company's
+native token (NAKA) data.`,
         },
         {
-          task: "Developed MetaMask Cryptocurrency wallet connection s company token data (NAKA coin).",
+          task: `Redesigned and migrated the website from React.js to Next.js using
+TypeScript.`,
         },
         {
-          task: "Redesigned and migrated the website from React to Next.js using TypeScript.",
+          task: `Developed an administrative dashboard with CRUD functionality for
+data and system management.`,
         },
         {
-          task: "Enhanced the website to support Service Workers and Progressive Web App (PWA) features, and optimized for SEO.",
-        },
-        {
-          task: "Developed gamified reward feature for cryptocurrency deposit and withdrawal transactions.",
-        },
-        {
-          task: "CRUD Admin management website.",
-        },
-        {
-          task: "Create System deposit and withdrawal transactions on telegram and coin conversion and trading transactions via smart contracts.",
-        },
-        {
-          task: "Support User / Deploy production",
+          task: `Provided technical user support, troubleshooting, and production
+deployment`,
         },
       ],
     },
     {
       company: "Swift Dynamics Co., Ltd.",
-      duration: "JUNE 2022 - PRESENT",
+      duration: "MAY 2021 - JUNE 2022",
       detail: [
         {
-          task: "Developed a drag-and-drop Todo List feature inspired by Jira.",
+          task: "Developed a team task tracking feature using a drag-and-drop format, inspired by Jira.",
         },
         {
-          task: "System for uploading documents or files within the organization",
+          task: "Developed an internal document and file upload system.",
         },
         {
-          task: "Document tracking tool. / Notification Document",
+          task: "Developed a document tracking and notification system.",
         },
         {
-          task: "Design UI/UX Platform for Product",
+          task: "Designed the UI/UX for a product platform.",
         },
         {
-          task: "Layout Dashboard Responsive / Dark Theme",
+          task: "Developed responsive dashboard layouts with dark mode support.",
         },
         {
-          task: "Multilingual system",
+          task: "Implemented multilingual support and localization.",
         },
       ],
     },

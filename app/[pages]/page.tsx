@@ -19,7 +19,7 @@ const HomePage = async ({ params }: { params?: Promise<{ pages: IHome }> }) => {
           <div className="bg-black-second max-h-max rounded-2xl px-3 py-8 sm:p-10">
             <div className="flex w-full flex-col items-center gap-4 text-center">
               <Image
-                src="/avatar/avatar_2.avif"
+                src="/avatar/Image_Me.avif"
                 width={180}
                 height={180}
                 loading="eager"
