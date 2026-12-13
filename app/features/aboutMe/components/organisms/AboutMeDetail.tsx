@@ -1,38 +1,29 @@
-import dynamic from "next/dynamic";
-import { TabLoadingSkeleton } from "@/components/ui/LoadingSkeleton";
+import CardDetail from "@/features/aboutMe/components/molecules/CardDetail";
+import MySkills from "@/features/aboutMe/components/molecules/MySkills";
 
-const CardDetail = dynamic(
-  () => import("@/features/aboutMe/components/molecules/CardDetail"),
-  { loading: () => <TabLoadingSkeleton /> },
-);
-const MySkills = dynamic(
-  () => import("@/features/aboutMe/components/molecules/MySkills"),
-  { loading: () => <TabLoadingSkeleton /> },
-);
-
-const AboutMeDetail = () => {
-  return (
-    <div className="p-6">
-      <h2 className="font-Roboto_Slab text-3xl text-white">About Me</h2>
-      <span className="bg-yellow-primary my-4 inline-block h-1.5 w-21.25 rounded-xs"></span>
-      <p className="text-gray-300">
-        Experienced Frontend Developer with 5 years of specialized experience in
-        building responsive and user-friendly web applications. Proficient in
-        React, Next.js, Tailwind CSS, and other frontend technologies. Known for
-        being a diligent and resilient professional who thrives in high-pressure
-        environments. Passionate about learning cutting-edge techniques and
-        committed to knowledge sharing within teams.
+const AboutMeDetail = () => (
+  <div className="about">
+    <section className="panel bio">
+      <h2 className="section-title">About Me</h2>
+      <p>
+        I’m a Frontend Developer with 5 years of experience building responsive,
+        user-friendly web applications.
       </p>
-      <h2 className="font-Roboto_Slab mt-6 mb-4 text-[28px] text-white">
-        What I&lsquo;m Doing
-      </h2>
+      <p>
+        I specialize in modern frontend technologies such as React, Next.js and
+        Tailwind CSS, and I enjoy sharing knowledge with the developer
+        community.
+      </p>
+    </section>
+    <section className="panel services">
+      <h2 className="section-title">What I’m Doing</h2>
       <CardDetail />
-      <h2 className="font-Roboto_Slab mt-6 mb-4 text-[28px] text-white">
-        Skills
-      </h2>
+    </section>
+    <section className="panel col-span-full">
+      <h2 className="section-title mb-5">Skills</h2>
       <MySkills />
-    </div>
-  );
-};
+    </section>
+  </div>
+);
 
 export default AboutMeDetail;

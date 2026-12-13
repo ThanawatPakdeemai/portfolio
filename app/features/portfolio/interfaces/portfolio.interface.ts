@@ -6,11 +6,6 @@ export interface IPortfolioData {
   href: string;
 }
 
-export interface ICardPreviewProps {
-  href?: string;
-  imageSrc: string;
-  altText: string;
-  width: number;
-  height: number;
+export interface ICardPreviewProps extends IPortfolioData {
   priority?: boolean;
 }

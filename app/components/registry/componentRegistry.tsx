@@ -5,10 +5,7 @@
  */
 
 import dynamic from "next/dynamic";
-import {
-  TabLoadingSkeleton,
-  LoadingSkeleton,
-} from "@/components/ui/LoadingSkeleton";
+import { TabLoadingSkeleton } from "@/components/ui/LoadingSkeleton";
 
 // Page components with loading fallbacks
 export const AboutMeDetail = dynamic(
@@ -29,15 +26,4 @@ export const PortfolioDetail = dynamic(
 export const ContactDetail = dynamic(
   () => import("@/features/contact/components/organisms/ContactDetail"),
   { loading: () => <TabLoadingSkeleton /> },
-);
-
-// Navigation components with loading fallbacks
-export const MenuMobile = dynamic(
-  () => import("@/app/components/atoms/nav/mobile/MenuMobile"),
-  { loading: () => <LoadingSkeleton height="h-10" width="w-full" /> },
-);
-
-export const MenuDesktop = dynamic(
-  () => import("@/app/components/atoms/nav/desktop/MenuDesktop"),
-  { loading: () => <LoadingSkeleton height="h-8" width="w-full" /> },
 );

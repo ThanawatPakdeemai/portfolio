@@ -1,0 +1,355 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-13T15:04:26Z",
+  "title": "Design System: Thanawat Pakdeemai",
+  "extensions": {
+    "colorMeta": {
+      "yellow-primary": {
+        "role": "primary",
+        "displayName": "Gold",
+        "canonical": "#ffcf53",
+        "tonalRamp": [
+          "oklch(15% 0.0232 87)",
+          "oklch(26% 0.0464 87)",
+          "oklch(38% 0.0696 87)",
+          "oklch(49% 0.0899 87)",
+          "oklch(61% 0.1131 87)",
+          "oklch(73% 0.1348 87)",
+          "oklch(85% 0.1116 87)",
+          "oklch(95% 0.0435 87)"
+        ]
+      },
+      "role": {
+        "role": "primary",
+        "displayName": "Warm gold",
+        "canonical": "#ffc14e",
+        "tonalRamp": [
+          "oklch(15% 0.0240 79)",
+          "oklch(26% 0.0480 79)",
+          "oklch(38% 0.0720 79)",
+          "oklch(49% 0.0930 79)",
+          "oklch(61% 0.1170 79)",
+          "oklch(73% 0.1395 79)",
+          "oklch(85% 0.1155 79)",
+          "oklch(95% 0.0450 79)"
+        ]
+      },
+      "rule": {
+        "role": "primary",
+        "displayName": "Underline gold",
+        "canonical": "#ffbf40",
+        "tonalRamp": [
+          "oklch(15% 0.0256 79)",
+          "oklch(26% 0.0512 79)",
+          "oklch(38% 0.0768 79)",
+          "oklch(49% 0.0992 79)",
+          "oklch(61% 0.1248 79)",
+          "oklch(73% 0.1488 79)",
+          "oklch(85% 0.1232 79)",
+          "oklch(95% 0.0480 79)"
+        ]
+      },
+      "icon": {
+        "role": "primary",
+        "displayName": "Pale gold",
+        "canonical": "#ffda77",
+        "tonalRamp": [
+          "oklch(15% 0.0208 89)",
+          "oklch(26% 0.0416 89)",
+          "oklch(38% 0.0624 89)",
+          "oklch(49% 0.0806 89)",
+          "oklch(61% 0.1014 89)",
+          "oklch(73% 0.1209 89)",
+          "oklch(85% 0.1001 89)",
+          "oklch(95% 0.0390 89)"
+        ]
+      },
+      "download": {
+        "role": "primary",
+        "displayName": "Light gold",
+        "canonical": "#ffdf90",
+        "tonalRamp": [
+          "oklch(15% 0.0176 88)",
+          "oklch(26% 0.0352 88)",
+          "oklch(38% 0.0528 88)",
+          "oklch(49% 0.0682 88)",
+          "oklch(61% 0.0858 88)",
+          "oklch(73% 0.1023 88)",
+          "oklch(85% 0.0847 88)",
+          "oklch(95% 0.0330 88)"
+        ]
+      },
+      "canvas": {
+        "role": "neutral",
+        "displayName": "Black",
+        "canonical": "#000000",
+        "tonalRamp": [
+          "oklch(15% 0.0 0)",
+          "oklch(26% 0.0 0)",
+          "oklch(38% 0.0 0)",
+          "oklch(49% 0.0 0)",
+          "oklch(61% 0.0 0)",
+          "oklch(73% 0.0 0)",
+          "oklch(85% 0.0 0)",
+          "oklch(95% 0.0 0)"
+        ]
+      },
+      "text": {
+        "role": "neutral",
+        "displayName": "White",
+        "canonical": "#fafafa",
+        "tonalRamp": [
+          "oklch(15% 0.0 0)",
+          "oklch(26% 0.0 0)",
+          "oklch(38% 0.0 0)",
+          "oklch(49% 0.0 0)",
+          "oklch(61% 0.0 0)",
+          "oklch(73% 0.0 0)",
+          "oklch(85% 0.0 0)",
+          "oklch(95% 0.0 0)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted text",
+        "canonical": "#d1d0d0",
+        "tonalRamp": [
+          "oklch(15% 0.0002 20)",
+          "oklch(26% 0.0003 20)",
+          "oklch(38% 0.0005 20)",
+          "oklch(49% 0.0006 20)",
+          "oklch(61% 0.0008 20)",
+          "oklch(73% 0.0009 20)",
+          "oklch(85% 0.0008 20)",
+          "oklch(95% 0.0003 20)"
+        ]
+      },
+      "edge": {
+        "role": "neutral",
+        "displayName": "Graphite",
+        "canonical": "#2d2c2b",
+        "tonalRamp": [
+          "oklch(15% 0.0005 65)",
+          "oklch(26% 0.001 65)",
+          "oklch(38% 0.0014 65)",
+          "oklch(49% 0.0019 65)",
+          "oklch(61% 0.0023 65)",
+          "oklch(73% 0.0028 65)",
+          "oklch(85% 0.0023 65)",
+          "oklch(95% 0.0009 65)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Dark ink",
+        "canonical": "#100c04",
+        "tonalRamp": [
+          "oklch(15% 0.0037 80)",
+          "oklch(26% 0.0074 80)",
+          "oklch(38% 0.011 80)",
+          "oklch(49% 0.0143 80)",
+          "oklch(61% 0.0179 80)",
+          "oklch(73% 0.0214 80)",
+          "oklch(85% 0.0177 80)",
+          "oklch(95% 0.0069 80)"
+        ]
+      },
+      "field": {
+        "role": "neutral",
+        "displayName": "Field black",
+        "canonical": "#080808",
+        "tonalRamp": [
+          "oklch(15% 0.0 0)",
+          "oklch(26% 0.0 0)",
+          "oklch(38% 0.0 0)",
+          "oklch(49% 0.0 0)",
+          "oklch(61% 0.0 0)",
+          "oklch(73% 0.0 0)",
+          "oklch(85% 0.0 0)",
+          "oklch(95% 0.0 0)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Profile name"
+      },
+      "role": {
+        "displayName": "Role",
+        "purpose": "Professional role"
+      },
+      "section": {
+        "displayName": "Section",
+        "purpose": "Section headings"
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Default text and form labels"
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Skill labels"
+      },
+      "bio": {
+        "displayName": "Biography",
+        "purpose": "About Me paragraphs"
+      }
+    },
+    "shadows": [
+      {
+        "name": "gold",
+        "value": "inset 0 1px #fff2ad, 0 3px 14px #c1871c26",
+        "purpose": "Send message button"
+      },
+      {
+        "name": "timeline",
+        "value": "0 0 10px #ffcf5370",
+        "purpose": "Timeline dots"
+      },
+      {
+        "name": "rule",
+        "value": "0 2px 12px #ffb83933",
+        "purpose": "Current page and section headings"
+      },
+      {
+        "name": "download",
+        "value": "0 0 15px #ffb64016",
+        "purpose": "Download CV link"
+      },
+      {
+        "name": "specialty",
+        "value": "0 0 10px #ffb93344",
+        "purpose": "Drop shadow on specialty icons"
+      }
+    ],
+    "motion": [
+      {
+        "name": "illuminate",
+        "value": "1.1s cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Wave entrance when reduced motion is off"
+      },
+      {
+        "name": "links",
+        "value": "color 0.2s",
+        "purpose": "Contact and navigation link hover"
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "about-max",
+        "value": "1100px"
+      },
+      {
+        "name": "profile-max",
+        "value": "950px"
+      },
+      {
+        "name": "specialties-max",
+        "value": "740px"
+      },
+      {
+        "name": "mobile-max",
+        "value": "700px"
+      },
+      {
+        "name": "sm",
+        "value": "40rem"
+      },
+      {
+        "name": "lg",
+        "value": "64rem"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Banner identity",
+      "kind": "custom",
+      "refersTo": "identity",
+      "description": "Places the role beneath the two-line name.",
+      "html": "<div class=\"ds-identity\"><h1>Thanawat<br>Pakdeemai</h1><p>Frontend Developer</p></div>",
+      "css": ".ds-identity{font-family:Montserrat,sans-serif;color:#fafafa}.ds-identity h1{margin:0;font-size:min(4.9vw,4.7rem);font-weight:800;letter-spacing:-.04em;line-height:.97}.ds-identity p{margin:.25rem 0 0;font-size:min(2.75vw,2.65rem);font-weight:650;color:#ffc14e;line-height:1.1;letter-spacing:-.028em}@media(max-width:700px){.ds-identity h1{font-size:8vw}.ds-identity p{font-size:4.35vw}}"
+    },
+    {
+      "name": "Section heading",
+      "kind": "custom",
+      "refersTo": "section-title",
+      "description": "Introduces a group of related content.",
+      "html": "<h2 class=\"ds-section-title\">Skills</h2>",
+      "css": ".ds-section-title{margin:0;color:#fafafa;font:750 clamp(1.5rem,2.5vw,2.4rem)/1.15 Montserrat,sans-serif;letter-spacing:-.03em}.ds-section-title::before{content:\"\";display:block;background:#ffbf40;border-radius:5px;height:5px;box-shadow:0 2px 12px #ffb83933;width:2.875rem;margin-bottom:.32em}"
+    },
+    {
+      "name": "Portfolio navigation",
+      "kind": "nav",
+      "refersTo": "tabs",
+      "description": "Underlines the current page and keeps Download CV on the right.",
+      "html": "<nav class=\"ds-tabs\" aria-label=\"Portfolio\"><a href=\"/\" aria-current=\"page\">About</a><a href=\"/resume\">Resume</a><a href=\"/portfolio\">Portfolio</a><a href=\"/contact\">Contact</a><a class=\"ds-download\" href=\"/document/Resume-ThanawatPakdeemai.pdf\" download aria-label=\"Download CV\"><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2M7 11l5 5l5-5m-5-7v12\"/></svg><span>Download CV</span></a></nav>",
+      "css": ".ds-tabs{font:400 1rem/1.5 Montserrat,sans-serif;color:#fafafa;letter-spacing:-.02em;box-sizing:border-box;display:flex;align-items:center;min-height:clamp(3.75rem,4.6vw,4.5rem);padding:0 min(1vw,1rem) 0 0;font-size:clamp(1rem,1.3vw,1.25rem);background:linear-gradient(125deg,#101010,#161616 35%,#101010);border:1px solid var(--color-edge,#2d2c2b);border-radius:clamp(.8rem,1.3vw,1.25rem)}.ds-tabs a{display:flex;justify-content:center;align-items:center;align-self:stretch;width:min(9.9vw,9.5rem);position:relative;transition:color .2s;color:inherit;text-decoration:none}.ds-tabs a:not(.ds-download):is(:hover,:active){color:var(--color-yellow-primary,#ffcf53)}.ds-tabs a:focus-visible{outline:2px solid var(--color-yellow-primary,#ffcf53);outline-offset:3px}.ds-tabs [aria-current]{font-weight:700}.ds-tabs [aria-current]::after{content:\"\";display:block;background:#ffbf40;border-radius:5px;height:5px;box-shadow:0 2px 12px #ffb83933;position:absolute;bottom:5px;width:57%}.ds-tabs .ds-download{width:auto;align-self:center;margin-left:auto}.ds-tabs .ds-download{box-sizing:border-box;display:inline-flex;justify-content:center;align-items:center;gap:.875rem;text-decoration:none;color:#ffdf90;border:1px solid #ffc54a;font-size:.9em;min-height:44px;font-weight:600;padding:0 clamp(.8rem,1.5vw,1.5rem);border-radius:.8rem;background:linear-gradient(130deg,#342615,#100e0a 40%);box-shadow:0 0 15px #ffb64016}.ds-download svg{color:var(--color-yellow-primary,#ffcf53)}.ds-download:is(:hover,:active){background:#362610}@media(max-width:950px){.ds-tabs a{width:14%}}@media(max-width:700px){.ds-tabs{font-size:clamp(.75rem,3.45vw,1rem);min-height:3.5rem;padding-inline:.25rem}.ds-tabs a{flex:1}.ds-tabs .ds-download{padding:0;min-width:44px;flex:none}.ds-download span{display:none}.ds-tabs [aria-current]::after{height:3px;width:80%}}"
+    },
+    {
+      "name": "Download CV",
+      "kind": "button",
+      "refersTo": "download",
+      "description": "Downloads the resume as a PDF.",
+      "html": "<a class=\"ds-download\" href=\"/document/Resume-ThanawatPakdeemai.pdf\" download aria-label=\"Download CV\"><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2M7 11l5 5l5-5m-5-7v12\"/></svg><span>Download CV</span></a>",
+      "css": ".ds-download{font:400 clamp(1rem,1.3vw,1.25rem)/1.5 Montserrat,sans-serif;letter-spacing:-.02em;transition:color .2s}.ds-download{box-sizing:border-box;display:inline-flex;justify-content:center;align-items:center;gap:.875rem;text-decoration:none;color:#ffdf90;border:1px solid #ffc54a;font-size:clamp(.9rem,1.17vw,1.125rem);min-height:44px;font-weight:600;padding:0 clamp(.8rem,1.5vw,1.5rem);border-radius:.8rem;background:linear-gradient(130deg,#342615,#100e0a 40%);box-shadow:0 0 15px #ffb64016}.ds-download svg{color:var(--color-yellow-primary,#ffcf53)}.ds-download:is(:hover,:active){background:#362610}.ds-download:focus-visible{outline:2px solid var(--color-yellow-primary,#ffcf53);outline-offset:3px}@media(max-width:700px){.ds-download{padding:0;min-width:44px;flex:none}.ds-download span{display:none}}"
+    },
+    {
+      "name": "Send message",
+      "kind": "button",
+      "refersTo": "gold-button",
+      "description": "Submits the contact form.",
+      "html": "<button class=\"ds-gold-button\" type=\"button\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"m22 2l-7 20l-4-9l-9-4Zm0 0L11 13\"/></svg>Send message</button>",
+      "css": ".ds-gold-button{font:400 1rem/1.5 Montserrat,sans-serif;color:#fafafa;letter-spacing:-.02em;box-sizing:border-box}.ds-gold-button{background:linear-gradient(#ffdf72,#d8a132);color:#100c04;font-weight:600;box-shadow:inset 0 1px #fff2ad,0 3px 14px #c1871c26}.ds-gold-button{border:none;display:inline-flex;min-height:2.75rem;cursor:pointer;align-items:center;justify-content:center;gap:.5rem;border-radius:9999px;padding:0 1.25rem;font-size:.875rem;line-height:1.25rem}.ds-gold-button:is(:hover,:active){filter:brightness(1.1)}.ds-gold-button:focus-visible{outline:2px solid var(--color-yellow-primary,#ffcf53);outline-offset:3px}.ds-gold-button:disabled{opacity:.65;cursor:wait}"
+    },
+    {
+      "name": "Specialty",
+      "kind": "card",
+      "refersTo": "specialty",
+      "description": "Pairs a skill area with an example.",
+      "html": "<article class=\"ds-specialty\"><svg aria-hidden=\"true\" viewBox=\"0 0 80 68\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"4\" y=\"6\" width=\"72\" height=\"56\" rx=\"6\"/><path d=\"M4 20h72M12 13h.5M19 13h.5M26 13h.5M29 34l-9 8 9 8m22-16 9 8-9 8M44 31l-8 22\"/></svg><div><h3>Web Development</h3><p>Build fast, responsive web applications with React, Next.js and Tailwind CSS.</p></div></article>",
+      "css": ".ds-specialty{font:400 1rem/1.5 Montserrat,sans-serif;color:#fafafa;letter-spacing:-.02em;box-sizing:border-box;border:1px solid var(--color-edge,#2d2c2b);background:linear-gradient(150deg,#191816,#0c0c0c 40%,#0e0e0e);border-radius:clamp(1rem,1.35vw,1.3rem);display:grid;grid-template-columns:28.8% 1fr;align-items:center;min-height:min(9.5vw,9.125rem);padding-block:1.05rem;letter-spacing:-.016em}.ds-specialty svg{width:59%;margin:auto;color:#ffda77;filter:drop-shadow(0 0 10px #ffb93344)}.ds-specialty>div{padding-inline:clamp(.875rem,1.75vw,1.65rem);border-left:1px solid #464442}.ds-specialty h3{margin:0;font-size:clamp(1.05rem,1.43vw,1.375rem);font-weight:700;line-height:1.15;letter-spacing:-.035em}.ds-specialty p{margin:.45rem 0 0;font-size:clamp(.9rem,1.05vw,1rem);color:#e2e2e2;line-height:1.4}@media(max-width:740px){.ds-specialty{grid-template-columns:min(25%,6rem) 1fr}.ds-specialty svg{width:64%}}"
+    },
+    {
+      "name": "Skill label",
+      "kind": "chip",
+      "refersTo": "skill",
+      "description": "Names a technology.",
+      "html": "<span class=\"ds-skill\">React</span>",
+      "css": ".ds-skill{font:400 1rem/1.5 Montserrat,sans-serif;color:#fafafa;letter-spacing:-.02em;box-sizing:border-box;border:1px solid var(--color-edge,#2d2c2b);background:linear-gradient(150deg,#191816,#0c0c0c 40%,#0e0e0e);display:inline-block;border-radius:2rem;padding:.45rem .8rem;font-size:.875rem;font-weight:500}"
+    },
+    {
+      "name": "Contact field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Collects an email address.",
+      "html": "<label class=\"ds-input\">Email address<input type=\"email\" autocomplete=\"email\" aria-invalid=\"false\"></label>",
+      "css": ".ds-input{font:400 1rem/1.5 Montserrat,sans-serif;color:#fafafa;letter-spacing:-.02em;box-sizing:border-box}.ds-input input{display:block;box-sizing:border-box;font:inherit;color:inherit;width:100%;margin-top:.5rem;padding:.75rem 1rem;background:#080808;border:1px solid #676767;border-radius:.75rem;caret-color:var(--color-yellow-primary,#ffcf53)}.ds-input input:is(:hover,:active,[aria-invalid=\"true\"]){border-color:var(--color-yellow-primary,#ffcf53)}.ds-input input:focus-visible{outline:2px solid var(--color-yellow-primary,#ffcf53);outline-offset:3px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Gold Wave",
+    "overview": "Fine strands of gold sweep behind Thanawat’s portrait on the left. His name sits on two lines above his role in the middle of the banner. Four contact links and his age form a column on the right.\n\nA gold underline marks the current page. Short gold rules above the section headings repeat that cue.",
+    "keyCharacteristics": [
+      "A left-aligned portrait against a continuous wave",
+      "Full-width navigation with an outlined Download CV link",
+      "Thin graphite outlines around dark surfaces"
+    ],
+    "rules": [
+      {
+        "name": "The Gold Light Rule",
+        "body": "Reserve glow for wave crests, gold rules, specialty icons, timeline dots and actions.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do place a 2.875rem by 5px gold rule above section headings.",
+      "Do preserve the 2px gold focus outline and 3px offset."
+    ],
+    "donts": [
+      "Don't let the wave cross the face.",
+      "Don't apply the send button gradient to navigation or static skill labels."
+    ]
+  }
+}

@@ -1,19 +1,26 @@
 import { ABOUT_ME_DATA } from "@/features/aboutMe/constants/aboutMe";
 
-const CardDetail = () => {
-  return (
-    <div className="grid grid-cols-1 gap-8 xl:grid-cols-2">
-      {ABOUT_ME_DATA.map((_a, i) => (
-        <div className="card-about" key={i}>
-          {_a.icon}
-          <div className="card-description">
-            <h3 className="card-title">{_a.title}</h3>
-            <p className="card-sub-title">{_a.subTitle}</p>
-          </div>
+const CardDetail = () => (
+  <div className="specialties">
+    {ABOUT_ME_DATA.map(({ icon, title, subTitle }) => (
+      <article className="specialty" key={title}>
+        <svg
+          aria-hidden="true"
+          viewBox="0 0 80 68"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="3.2"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        >
+          {icon}
+        </svg>
+        <div>
+          <h3>{title}</h3>
+          <p>{subTitle}</p>
         </div>
-      ))}
-    </div>
-  );
-};
-
+      </article>
+    ))}
+  </div>
+);
 export default CardDetail;

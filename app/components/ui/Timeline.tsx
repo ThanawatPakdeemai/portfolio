@@ -9,12 +9,8 @@ const Timeline = () => {
       {/* Experience Section */}
       <div className="flex items-center">
         <div className="icon-group">{EXPERIENCE_DATA.icon}</div>
-        <h2 className="pl-4 text-2xl font-medium text-white">
-          {EXPERIENCE_DATA.title}
-        </h2>
+        <h3 className="pl-3 text-xl font-semibold">{EXPERIENCE_DATA.title}</h3>
       </div>
-
-      <span className="icon-line" />
 
       <ul className="sessions">
         {EXPERIENCE_DATA.data.map((_elm, _index) => {
@@ -36,12 +32,8 @@ const Timeline = () => {
       {/* Education Section */}
       <div className="mt-8 flex items-center">
         <div className="icon-group">{EDUCATTION_DATA.icon}</div>
-        <h2 className="pl-4 text-2xl font-medium text-white">
-          {EDUCATTION_DATA.title}
-        </h2>
+        <h3 className="pl-3 text-xl font-semibold">{EDUCATTION_DATA.title}</h3>
       </div>
-
-      <span className="icon-line" />
 
       <ul className="sessions">
         <li className="dot">
@@ -54,28 +46,6 @@ const Timeline = () => {
           </ul>
         </li>
       </ul>
-
-      {/* Skills Section */}
-      {/*
-      <div className="mt-8 flex items-center">
-        <div className="icon-group">{SKILLS_DATA.icon}</div>
-        <h2 className="pl-4 text-2xl font-medium text-white">
-          {SKILLS_DATA.title}
-        </h2>
-      </div>
-
-      <span className="icon-line" />
-
-      <ul className="sessions">
-        <li className="dot">
-          <ul className="sub-detail grid grid-cols-5">
-            {SKILLS_DATA.data.map((_item, _index) => {
-              return <li key={_index}>{_item}</li>;
-            })}
-          </ul>
-        </li>
-      </ul>
-      */}
     </div>
   );
 };
