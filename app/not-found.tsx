@@ -1,15 +1,13 @@
+import Link from "next/link";
+
 export default function NotFound() {
   return (
-    <main className="flex h-[calc(100%-10rem)] flex-col items-center justify-center px-6">
-      <div className="flex flex-col items-center gap-10 p-8 text-center text-white sm:flex-row">
-        <h1 className="text-2xl font-semibold tracking-tight md:text-3xl">
-          404
-        </h1>
-        <div className="hidden h-20 w-px bg-white/30 sm:block" />
-        <p className="text-lg font-medium text-white/90 md:text-2xl">
-          This page could not be found.
-        </p>
-      </div>
-    </main>
+    <div className="flex flex-col items-start gap-4 p-5 sm:p-8">
+      <p className="stencil text-safety text-7xl tabular-nums">404</p>
+      <p className="text-paint text-lg">This page could not be found.</p>
+      <Link href="/" className="plate">
+        Back to About
+      </Link>
+    </div>
   );
 }

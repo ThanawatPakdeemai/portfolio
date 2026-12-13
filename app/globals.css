@@ -1,158 +1,253 @@
 @import "tailwindcss";
-@import "./accessory.css";
-@import "./starbackground.css";
 
 @theme {
-  --font-system: "system-ui", sans-serif;
-  --font-Roboto_Slab: "Roboto Slab", sans-serif;
-  --color-yellow-primary: #efc576;
-  --color-yellow-second: #f1d196;
-  --color-gray-01: #a6a6a6;
-  --color-gray-02: #313131;
-  --color-gray-03: #d3d3d3;
-  --color-black-primary: #1c1c1c;
-  --color-black-second: #252525;
-  --color-black-01: #313131;
-  --color-black-02: #4b4b4b;
+  --font-stencil: var(--font-big-stencil), "Arial Narrow", sans-serif;
+  --font-body: var(--font-sarabun), system-ui, sans-serif;
+
+  --color-asphalt: #0b0b0a;
+  --color-enamel: #161614;
+  --color-enamel-raised: #22211d;
+  --color-steel: #3a3830;
+  --color-steel-light: #5c584b;
+  --color-safety: #f2c200;
+  --color-safety-hot: #ffd21f;
+  --color-amber: #d8a422;
+  --color-paint: #f4f1e6;
+  --color-paint-dim: #b4ae9c;
+  --color-tar: #0f0e0c;
 }
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-  --font-system:
-    system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica,
-    Arial, sans-serif;
+/* ---------- Browser surfaces ---------- */
+
+html {
+  color-scheme: dark;
+  scrollbar-color: var(--color-steel-light) var(--color-asphalt);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+body {
+  @apply bg-asphalt font-body text-paint antialiased;
+  min-height: 100dvh;
+}
+
+::selection {
+  background: var(--color-safety);
+  color: var(--color-tar);
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-safety);
+  outline-offset: 3px;
+}
+
+/* ---------- Boards ---------- */
+
+.board {
+  @apply bg-enamel rounded-[2px];
+  border: 1px solid var(--color-steel);
+}
+
+/* black-yellow hazard tape along a board's top edge */
+.tape {
+  @apply block h-2.5 w-full;
+  background: repeating-linear-gradient(
+    -45deg,
+    var(--color-safety) 0 14px,
+    var(--color-tar) 14px 28px
+  );
+}
+
+.stencil {
+  @apply font-stencil leading-[0.9] font-extrabold tracking-[0.02em] uppercase;
+}
+
+/* label/value rows, the site board's table */
+.spec-row {
+  @apply grid grid-cols-[4.75rem_1fr] items-baseline gap-3 py-2.5;
+  border-top: 1px solid var(--color-steel);
+}
+.spec-row.stack {
+  @apply grid-cols-1 gap-2 sm:grid-cols-[4.75rem_1fr] sm:gap-3;
+}
+.spec-label {
+  @apply text-paint-dim text-xs font-semibold tracking-[0.12em] uppercase;
+}
+.spec-value {
+  @apply text-paint min-w-0 tabular-nums;
+}
+
+.status {
+  @apply bg-safety text-tar inline-flex items-center gap-1.5 rounded-[2px] px-2 py-0.5 text-xs font-bold tracking-[0.12em] uppercase;
+}
+.status::before {
+  content: "";
+  @apply bg-tar h-1.5 w-1.5 rounded-full;
+}
+
+/* ---------- Licence board (profile) ---------- */
+
+.licence-photo {
+  @apply rounded-[2px] object-cover grayscale-[15%];
+  border: 1px solid var(--color-steel-light);
+}
+
+a.spec-row {
+  @apply transition-colors duration-150;
+}
+a.spec-row:hover .spec-value {
+  @apply text-safety;
+}
+
+/* ---------- Plates (buttons) ---------- */
+
+.plate {
+  @apply bg-safety text-tar font-stencil relative inline-flex h-12 items-center justify-center gap-2.5 rounded-[2px] px-6 text-xl font-extrabold tracking-[0.06em] uppercase;
+  box-shadow: 0 6px 14px -6px rgb(0 0 0 / 0.8);
+  transition:
+    background-color 150ms ease-out,
+    transform 150ms ease-out;
+}
+.plate:hover {
+  @apply bg-safety-hot;
+}
+.plate:active {
+  transform: translateY(1px);
+}
+.plate:disabled {
+  @apply cursor-wait opacity-70;
+}
+
+/* ---------- Tabs ---------- */
+
+.tab-row {
+  @apply grid grid-cols-4 gap-1.5;
+}
+.tab-plate {
+  @apply bg-enamel-raised text-paint-dim font-stencil flex h-11 items-center justify-center rounded-[2px] text-[0.9rem] font-bold tracking-normal uppercase transition-colors duration-150 min-[400px]:text-base sm:text-xl sm:tracking-[0.08em];
+  border: 1px solid var(--color-steel);
+}
+.tab-plate:hover {
+  @apply text-paint border-steel-light;
+}
+.tab-plate[aria-current="page"] {
+  @apply bg-safety text-tar border-safety;
+}
+
+/* the stencil title sprays on left to right */
+.spray {
+  animation: spray 420ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+@keyframes spray {
+  from {
+    clip-path: inset(0 100% 0 0);
+    filter: blur(2px);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+    filter: blur(0);
   }
 }
 
-/* body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
-} */
+/* ---------- Section headings ---------- */
 
-.bg-linear-black {
-  background: linear-gradient(315deg, #252525, #323131);
+.section-title {
+  @apply font-stencil text-paint text-[2rem] leading-none font-extrabold tracking-[0.03em] uppercase sm:text-[2.4rem];
 }
 
+/* ---------- Skills: stencilled plates ---------- */
+
+.skill-grid {
+  @apply flex flex-wrap gap-1.5;
+}
+.skill {
+  @apply bg-enamel-raised text-amber font-stencil rounded-[2px] px-3.5 py-2 text-xl leading-none font-bold tracking-[0.04em] uppercase;
+  border: 1px solid var(--color-steel);
+}
+
+/* ---------- Scope list (tasks) ---------- */
+
+.scope > li {
+  @apply text-paint-dim relative max-w-[70ch] pl-5 leading-relaxed;
+}
+.scope > li + li {
+  @apply mt-1.5;
+}
+.scope > li::before {
+  content: "";
+  @apply bg-amber absolute top-[0.62em] left-0 h-2 w-2;
+}
+
+/* ---------- Portfolio boards ---------- */
+
+.project {
+  @apply block transition-transform duration-200;
+}
+.project:hover {
+  transform: translateY(-3px);
+}
+.project:hover .project-name {
+  @apply text-safety;
+}
+
+/* ---------- Contact: work request ---------- */
+
+.field {
+  @apply flex flex-col gap-1.5;
+}
+.field-label {
+  @apply text-paint-dim text-xs font-semibold tracking-[0.12em] uppercase;
+}
 .input {
-  width: 100%;
-  height: 3rem;
-  padding-left: 0.8em;
-  outline: none;
-  overflow: hidden;
-  background-color: rgba(255 255 255 / 7%);
-  border-radius: 10px;
-  color: #fff;
+  @apply bg-tar text-paint h-12 w-full rounded-[2px] px-3.5 transition-colors duration-150 outline-none;
+  border: 1px solid var(--color-steel-light);
 }
-.input::placeholder {
-  color: #b3b3b3;
+.input:hover {
+  @apply border-paint-dim;
 }
-.input:hover,
 .input:focus {
-  border: 2px solid #efc576;
-  box-shadow: 0px 0px 0px 7px rgb(239, 197, 118, 20%);
-  background-color: rgba(255 255 255 / 7%);
+  @apply border-safety;
+  box-shadow: 0 0 0 3px rgb(242 194 0 / 0.2);
+}
+.input[aria-invalid="true"] {
+  @apply border-[#ff7a59];
 }
 .area {
-  /* min-height: 200px;
-  max-height: 220px; */
-  align-content: normal;
-  padding: 16px 20px;
-  overflow: auto;
+  @apply h-56 resize-y py-3;
+}
+.field-error {
+  @apply flex items-center gap-1.5 text-sm text-[#ff9c80];
 }
 
-.card-profile {
-  @apply bg-[#474747];
-  @apply h-48 w-48 rounded-2xl;
-  box-shadow:
-    rgba(0, 0, 0, 0.25) 0px 54px 55px,
-    rgba(0, 0, 0, 0.12) 0px -12px 30px,
-    rgba(0, 0, 0, 0.12) 0px 4px 6px,
-    rgba(0, 0, 0, 0.17) 0px 12px 13px,
-    rgba(0, 0, 0, 0.09) 0px -3px 5px;
-}
+/* ---------- Loading ---------- */
 
-.badge-profile {
-  @apply bg-gray-02 text-gray-03 w-max px-2 py-1 text-center text-sm;
-  border-radius: 5px;
-  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
-}
-
-.social-group {
-  @apply hover:bg-yellow-primary flex items-center gap-6 hover:rounded-md hover:p-0.75;
-  @apply max-w-[16.625rem];
-}
-
-.social-icons {
-  @apply flex h-11.25 w-15 items-center justify-center rounded-lg;
-  background: linear-gradient(315deg, #252525, #323131);
-  transition: all 265ms ease-out;
-}
-
-.social-icons-rotate {
-  @apply transition-all group-hover:origin-center group-hover:scale-110;
-  @apply group-hover:group-odd:rotate-20;
-}
-
-.social-title {
-  @apply text-gray-400 group-hover:font-semibold group-hover:text-[#616161];
-}
-
-.social-sub-title {
-  @apply text-white group-hover:font-semibold group-hover:text-[#434343];
-}
-
-.menu-mobile {
-  @apply hover:bg-yellow-primary flex h-11 w-11 items-center justify-center rounded-lg;
-}
-
-.btn-download {
-  @apply flex h-[45px] cursor-pointer items-center gap-2.5 rounded-lg p-3.5 font-medium;
-  background: linear-gradient(315deg, #252525, #323131);
-}
-.btn-download:hover {
-  background: #efc576;
-}
-
-/* From Uiverse.io by aryamitra06 */
 .loader {
-  display: flex;
-  align-items: center;
+  @apply flex min-h-60 items-center justify-center gap-[5px];
 }
-
 .bar {
-  display: inline-block;
-  width: 3px;
-  height: 20px;
-  background-color: rgba(255, 255, 255, 0.5);
-  border-radius: 10px;
-  animation: scale-up4 1s linear infinite;
+  @apply bg-safety inline-block h-5 w-[3px];
+  animation: bar-pulse 1s ease-in-out infinite;
 }
-
 .bar:nth-child(2) {
-  height: 35px;
-  margin: 0 5px;
-  animation-delay: 0.25s;
+  @apply h-9;
+  animation-delay: 0.2s;
 }
-
 .bar:nth-child(3) {
-  animation-delay: 0.5s;
+  animation-delay: 0.4s;
+}
+@keyframes bar-pulse {
+  30% {
+    transform: scaleY(1.4);
+  }
+  60% {
+    transform: scaleY(1);
+  }
 }
 
-@keyframes scale-up4 {
-  20% {
-    background-color: #ffff;
-    transform: scaleY(1.5);
-  }
-
-  40% {
-    transform: scaleY(1);
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
   }
 }

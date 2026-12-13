@@ -3,80 +3,88 @@ import {
   EXPERIENCE_DATA,
 } from "@/features/resume/constants/resume";
 
+// A period that runs to "present" is still in progress; anything else has an end date.
+const statusOf = (duration: string) =>
+  /present/i.test(duration) ? "In progress" : "Completed";
+
+const SiteBoard = ({
+  project,
+  period,
+  children,
+}: {
+  project: string;
+  period: string;
+  children: React.ReactNode;
+}) => (
+  <li>
+    <span className="tape" aria-hidden="true" />
+    <div className="pt-4">
+      <div className="flex flex-wrap items-start justify-between gap-3">
+        <h4 className="stencil text-paint text-[1.9rem] sm:text-[2.2rem]">
+          {project}
+        </h4>
+        <span className="status">{statusOf(period)}</span>
+      </div>
+      <div className="spec-row mt-4">
+        <span className="spec-label">
+          Period
+          <span lang="th" className="block tracking-normal normal-case">
+            ระยะเวลา
+          </span>
+        </span>
+        <span className="spec-value">{period}</span>
+      </div>
+      <div className="spec-row stack">
+        <span className="spec-label">
+          Scope
+          <span lang="th" className="block tracking-normal normal-case">
+            ขอบเขตงาน
+          </span>
+        </span>
+        <div className="spec-value">{children}</div>
+      </div>
+    </div>
+  </li>
+);
+
 const Timeline = () => {
   return (
-    <div>
-      {/* Experience Section */}
-      <div className="flex items-center">
-        <div className="icon-group">{EXPERIENCE_DATA.icon}</div>
-        <h2 className="pl-4 text-2xl font-medium text-white">
+    <>
+      <section aria-labelledby="experience" className="mt-10">
+        <h3 id="experience" className="section-title">
           {EXPERIENCE_DATA.title}
-        </h2>
-      </div>
-
-      <span className="icon-line" />
-
-      <ul className="sessions">
-        {EXPERIENCE_DATA.data.map((_elm, _index) => {
-          return (
-            <li className="dot" key={_index}>
-              <div className="company">{_elm.company}</div>
-              <div className="time">{_elm.duration}</div>
-
-              <ul className="sub-detail">
-                {_elm.detail.map((_detailItem, _detailIndex) => {
-                  return <li key={_detailIndex}>{_detailItem.task}</li>;
-                })}
+        </h3>
+        <ol className="mt-5 flex flex-col gap-10">
+          {EXPERIENCE_DATA.data.map((job) => (
+            <SiteBoard
+              key={job.company}
+              project={job.company}
+              period={job.duration}
+            >
+              <ul className="scope">
+                {job.detail.map((d) => (
+                  <li key={d.task}>{d.task}</li>
+                ))}
               </ul>
-            </li>
-          );
-        })}
-      </ul>
+            </SiteBoard>
+          ))}
+        </ol>
+      </section>
 
-      {/* Education Section */}
-      <div className="mt-8 flex items-center">
-        <div className="icon-group">{EDUCATTION_DATA.icon}</div>
-        <h2 className="pl-4 text-2xl font-medium text-white">
+      <section aria-labelledby="education" className="mt-12">
+        <h3 id="education" className="section-title">
           {EDUCATTION_DATA.title}
-        </h2>
-      </div>
-
-      <span className="icon-line" />
-
-      <ul className="sessions">
-        <li className="dot">
-          <div className="company">{EDUCATTION_DATA.university}</div>
-
-          <div className="time">{EDUCATTION_DATA.duration}</div>
-
-          <ul className="sub-detail">
-            <li>{EDUCATTION_DATA.degree}</li>
-          </ul>
-        </li>
-      </ul>
-
-      {/* Skills Section */}
-      {/*
-      <div className="mt-8 flex items-center">
-        <div className="icon-group">{SKILLS_DATA.icon}</div>
-        <h2 className="pl-4 text-2xl font-medium text-white">
-          {SKILLS_DATA.title}
-        </h2>
-      </div>
-
-      <span className="icon-line" />
-
-      <ul className="sessions">
-        <li className="dot">
-          <ul className="sub-detail grid grid-cols-5">
-            {SKILLS_DATA.data.map((_item, _index) => {
-              return <li key={_index}>{_item}</li>;
-            })}
-          </ul>
-        </li>
-      </ul>
-      */}
-    </div>
+        </h3>
+        <ol className="mt-5">
+          <SiteBoard
+            project={EDUCATTION_DATA.university}
+            period={EDUCATTION_DATA.duration}
+          >
+            <p className="text-paint-dim">{EDUCATTION_DATA.degree}</p>
+          </SiteBoard>
+        </ol>
+      </section>
+    </>
   );
 };
 

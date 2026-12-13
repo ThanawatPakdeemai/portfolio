@@ -1,38 +1,19 @@
 import dynamic from "next/dynamic";
-import { ReactElement } from "react";
 import { IAboutMe } from "@/features/aboutMe/interfaces/aboutme.interfaces";
-import Image from "next/image";
 
-const ZustandIcon = dynamic(() => import("@/icons/ZustandIcon"));
-const TypescriptIcon = dynamic(() => import("@/icons/TypescriptIcon"));
-const TailwindIcon = dynamic(() => import("@/icons/TailwindIcon"));
-const ReduxIcon = dynamic(() => import("@/icons/ReduxIcon"));
-const ReactIcon = dynamic(() => import("@/icons/ReactIcon"));
-const NextjsIcon = dynamic(() => import("@/icons/NextjsIcon"));
-const JavascriptIcon = dynamic(() => import("@/icons/JavascriptIcon"));
-const EthIcon = dynamic(() => import("@/icons/EthIcon"));
-const ChatgptIcon = dynamic(() => import("@/icons/ChatgptIcon"));
-const PwaIcon = dynamic(() => import("@/icons/PwaIcon"));
 const ResponsiveIcon = dynamic(() => import("@/icons/ResponsiveIcon"));
 const WebSEOIcon = dynamic(() => import("@/icons/WebSEOIcon"));
 const DesignIcon = dynamic(() => import("@/icons/DesignIcon"));
 const ServerIcon = dynamic(() => import("@/icons/ServerIcon"));
-const AntDesignIcon = dynamic(() => import("@/icons/AntDesignIcon"));
 
-const width = "50px";
-const height = "50px";
-const fill = "#efc576";
+const width = "40px";
+const height = "40px";
+const fill = "currentColor";
 
-interface ISKills {
-  icon: ReactElement;
-  name: string;
-}
-
-const skillIconSize = 120;
 
 export const ABOUT_ME_DATA: IAboutMe[] = [
   {
-    title: "Ux/Ui Design",
+    title: "UX/UI Design",
     subTitle:
       "I have experience in designing beautiful and user-centric UX/UI that meets user requirements and expectations. I can create designs tailored to specific project needs while maintaining both aesthetics and functionality.",
     icon: <DesignIcon width={width} height={height} fill={fill} />,
@@ -57,79 +38,37 @@ export const ABOUT_ME_DATA: IAboutMe[] = [
   },
 ];
 
-export const SKILLS_DATA: ISKills[] = [
+export const SPECIALTIES_DATA: (Omit<IAboutMe, "icon"> & { stack: string })[] = [
   {
-    icon: <JavascriptIcon width={skillIconSize} height={skillIconSize} />,
-    name: "JavaScript",
+    title: "Web3 Wallet Auth",
+    stack: "MetaMask · NextAuth.js · NAKA",
+    subTitle:
+      "MetaMask sign-in with NextAuth.js, wired to the company's NAKA token data.",
   },
   {
-    icon: <TypescriptIcon width={skillIconSize} height={skillIconSize} />,
-    name: "TypeScript",
+    title: "Crypto Rewards",
+    stack: "Deposit · Withdrawal · Gamification",
+    subTitle:
+      "Gamified reward features for cryptocurrency deposit and withdrawal transactions.",
   },
   {
-    icon: <TailwindIcon width={skillIconSize} height={skillIconSize} />,
-    name: "Tailwind CSS",
+    title: "AI Prompt Platform",
+    stack: "Claude · Gemini · ChatGPT",
+    subTitle: "One platform that brings Claude, Gemini and ChatGPT together.",
   },
-  {
-    icon: <NextjsIcon width={skillIconSize} height={skillIconSize} />,
-    name: "Next.js",
-  },
-  {
-    icon: (
-      <Image
-        src="/logo/logo-nextAuth.webp"
-        width={skillIconSize}
-        height={skillIconSize}
-        style={{
-          width: "100%",
-          height: "auto",
-        }}
-        alt="next-auth"
-      />
-    ),
-    name: "Next-Auth",
-  },
-  {
-    icon: <ReactIcon width={skillIconSize} height={skillIconSize} />,
-    name: "React",
-  },
-  {
-    icon: (
-      <Image
-        src="/logo/logo-zustand.webp"
-        width={skillIconSize}
-        height={skillIconSize}
-        style={{
-          width: "100%",
-          height: "auto",
-        }}
-        alt="zustand"
-      />
-    ),
-    name: "Zustand",
-  },
-  // {
-  //   icon: <ZustandIcon width={skillIconSize} height={skillIconSize} />,
-  //   name: "Zustand",
-  // },
-  {
-    icon: <ReduxIcon width={skillIconSize} height={skillIconSize} />,
-    name: "Redux",
-  },
-  {
-    icon: <ChatgptIcon width={skillIconSize} height={skillIconSize} />,
-    name: "ChatGPT API",
-  },
-  {
-    icon: <PwaIcon width={skillIconSize} height={skillIconSize} />,
-    name: "PWA",
-  },
-  {
-    icon: <EthIcon width={skillIconSize} height={skillIconSize} />,
-    name: "Ethereum",
-  },
-  {
-    icon: <AntDesignIcon width={skillIconSize} height={skillIconSize} />,
-    name: "Ant Design",
-  },
+];
+
+export const SKILLS_DATA: { name: string }[] = [
+  { name: "JavaScript" },
+  { name: "TypeScript" },
+  { name: "Tailwind CSS" },
+  { name: "Next.js" },
+  { name: "Next-Auth" },
+  { name: "React" },
+  { name: "Zustand" },
+  { name: "Redux" },
+  { name: "ChatGPT API" },
+  { name: "PWA" },
+  { name: "Ethereum" },
+  { name: "Ant Design" },
 ];

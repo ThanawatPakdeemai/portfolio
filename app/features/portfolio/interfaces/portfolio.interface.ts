@@ -1,4 +1,5 @@
 export interface IPortfolioData {
+  title: string;
   imageSrc: string;
   altText: string;
   width: number;
@@ -7,7 +8,8 @@ export interface IPortfolioData {
 }
 
 export interface ICardPreviewProps {
-  href?: string;
+  title: string;
+  href: string;
   imageSrc: string;
   altText: string;
   width: number;

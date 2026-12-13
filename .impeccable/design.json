@@ -1,0 +1,416 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-13T10:26:13+00:00",
+  "title": "Design System: Thanawat Pakdeemai Portfolio",
+  "extensions": {
+    "colorMeta": {
+      "asphalt": {
+        "role": "neutral",
+        "displayName": "Asphalt",
+        "canonical": "#0b0b0a",
+        "tonalRamp": [
+          "#1f1f1e",
+          "#3f3f3b",
+          "#5f5f57",
+          "#7f7f74",
+          "#9c9c93",
+          "#b8b8b3",
+          "#d5d5d3",
+          "#f3f3f2"
+        ]
+      },
+      "enamel": {
+        "role": "neutral",
+        "displayName": "Black Enamel",
+        "canonical": "#161614",
+        "tonalRamp": [
+          "#1f1f1e",
+          "#3f3f3b",
+          "#5f5f57",
+          "#7f7f74",
+          "#9c9c93",
+          "#b8b8b3",
+          "#d5d5d3",
+          "#f3f3f2"
+        ]
+      },
+      "enamel-raised": {
+        "role": "neutral",
+        "displayName": "Raised Enamel",
+        "canonical": "#22211d",
+        "tonalRamp": [
+          "#201f1d",
+          "#403f3a",
+          "#615f55",
+          "#837f70",
+          "#9f9c90",
+          "#bab8b1",
+          "#d6d5d2",
+          "#f3f3f2"
+        ]
+      },
+      "steel": {
+        "role": "neutral",
+        "displayName": "Steel",
+        "canonical": "#3a3830",
+        "tonalRamp": [
+          "#20201d",
+          "#413f39",
+          "#625f54",
+          "#84806e",
+          "#a09d8f",
+          "#bbb9b1",
+          "#d6d5d2",
+          "#f3f3f2"
+        ]
+      },
+      "steel-light": {
+        "role": "neutral",
+        "displayName": "Light Steel",
+        "canonical": "#5c584b",
+        "tonalRamp": [
+          "#201f1d",
+          "#413f39",
+          "#635f53",
+          "#85806d",
+          "#a19c8e",
+          "#bbb9b0",
+          "#d7d5d1",
+          "#f3f3f2"
+        ]
+      },
+      "safety": {
+        "role": "primary",
+        "displayName": "Safety Yellow",
+        "canonical": "#f2c200",
+        "tonalRamp": [
+          "#2f290e",
+          "#675613",
+          "#a78910",
+          "#efc004",
+          "#f3cf3c",
+          "#ecd77f",
+          "#eee4ba",
+          "#f8f6ec"
+        ]
+      },
+      "safety-hot": {
+        "role": "primary",
+        "displayName": "Hot Safety Yellow",
+        "canonical": "#ffd21f",
+        "tonalRamp": [
+          "#2f290e",
+          "#675613",
+          "#a78810",
+          "#efc004",
+          "#f3ce3c",
+          "#ecd67f",
+          "#eee4ba",
+          "#f8f6ec"
+        ]
+      },
+      "amber": {
+        "role": "secondary",
+        "displayName": "Amber Gold",
+        "canonical": "#d8a422",
+        "tonalRamp": [
+          "#2b2412",
+          "#5b4a1e",
+          "#927324",
+          "#cf9e24",
+          "#dab455",
+          "#ddc78e",
+          "#e7dcc1",
+          "#f7f4ee"
+        ]
+      },
+      "paint": {
+        "role": "neutral",
+        "displayName": "Enamel Paint",
+        "canonical": "#f4f1e6",
+        "tonalRamp": [
+          "#252218",
+          "#4d462d",
+          "#786c3e",
+          "#a7934c",
+          "#bbac74",
+          "#cbc2a1",
+          "#dedaca",
+          "#f5f4f0"
+        ]
+      },
+      "paint-dim": {
+        "role": "neutral",
+        "displayName": "Dim Paint",
+        "canonical": "#b4ae9c",
+        "tonalRamp": [
+          "#21201c",
+          "#434037",
+          "#656051",
+          "#8a8169",
+          "#a49e8b",
+          "#bdbaae",
+          "#d8d6d0",
+          "#f3f3f1"
+        ]
+      },
+      "tar": {
+        "role": "neutral",
+        "displayName": "Tar",
+        "canonical": "#0f0e0c",
+        "tonalRamp": [
+          "#201f1d",
+          "#413e38",
+          "#635e53",
+          "#867e6c",
+          "#a29b8d",
+          "#bcb8b0",
+          "#d7d5d1",
+          "#f3f2f2"
+        ]
+      },
+      "signal-error": {
+        "role": "error",
+        "displayName": "Error Orange",
+        "canonical": "#ff7a59",
+        "tonalRamp": [
+          "#2f150e",
+          "#672413",
+          "#a72e10",
+          "#ef3204",
+          "#f3603c",
+          "#ec957f",
+          "#eec4ba",
+          "#f8efec"
+        ]
+      },
+      "signal-error-text": {
+        "role": "error",
+        "displayName": "Error Orange Text",
+        "canonical": "#ff9c80",
+        "tonalRamp": [
+          "#2f150e",
+          "#672513",
+          "#a73110",
+          "#ef3704",
+          "#f3643c",
+          "#ec977f",
+          "#eec6ba",
+          "#f8efec"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Active tab title (sprayed on) and the licence-board name."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section titles inside a tab."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Project and company names on site boards and project boards."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Descriptions and scope lists in Dim Paint, 52-70ch."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Spec labels (bilingual English / Thai on site boards), field labels, status stamps."
+      },
+      "tag": {
+        "displayName": "Tag",
+        "purpose": "Amber stencil skill plates."
+      },
+      "plate": {
+        "displayName": "Plate",
+        "purpose": "Stencil label on action plates."
+      }
+    },
+    "shadows": [
+      {
+        "name": "plate-drop",
+        "value": "0 6px 14px -6px rgb(0 0 0 / 0.8)",
+        "purpose": "Under action plates only."
+      },
+      {
+        "name": "focus-halo",
+        "value": "0 0 0 3px rgb(242 194 0 / 0.2)",
+        "purpose": "Focused input, with the border turning safety yellow."
+      }
+    ],
+    "motion": [
+      {
+        "name": "spray",
+        "value": "420ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Tab title clip-reveal left to right with a 2px blur clearing."
+      },
+      {
+        "name": "state",
+        "value": "150ms ease-out",
+        "purpose": "Colour and border changes on plates, tabs, inputs, spec rows."
+      },
+      {
+        "name": "project-lift",
+        "value": "200ms, translateY(-3px)",
+        "purpose": "Project board hover lift with the name turning safety yellow."
+      },
+      {
+        "name": "bar-pulse",
+        "value": "1s ease-in-out infinite, 0.2s stagger",
+        "purpose": "Three-bar loader."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "0.01ms",
+        "purpose": "All animations and transitions collapse under prefers-reduced-motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      },
+      {
+        "name": "xl",
+        "value": "1280px"
+      },
+      {
+        "name": "2xl",
+        "value": "1536px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Action Plate",
+      "kind": "button",
+      "refersTo": "plate",
+      "description": "The flat yellow enamel plate; every primary action (Download Resume, Send request).",
+      "html": "<a class=\"ds-plate\" href=\"#\">Download Resume</a>",
+      "css": ".ds-plate{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:48px;padding:0 24px;border-radius:2px;background-color:#f2c200;color:#0f0e0c;font-family:'Big Shoulders Stencil','Arial Narrow',sans-serif;font-weight:800;text-transform:uppercase;font-size:20px;letter-spacing:.06em;text-decoration:none;box-shadow:0 6px 14px -6px rgb(0 0 0/.8);transition:background-color 150ms ease-out,transform 150ms ease-out;}.ds-plate:hover{background-color:#ffd21f;}.ds-plate:active{transform:translateY(1px);}.ds-plate:focus-visible{outline:3px solid #f2c200;outline-offset:3px;}"
+    },
+    {
+      "name": "Tab Plates",
+      "kind": "nav",
+      "refersTo": "tab-plate",
+      "description": "Four-up enamel tab plates; the current route fills yellow.",
+      "html": "<nav class=\"ds-tabs\"><a class=\"ds-tab\" aria-current=\"page\" href=\"#\">About</a><a class=\"ds-tab\" href=\"#\">Resume</a><a class=\"ds-tab\" href=\"#\">Portfolio</a><a class=\"ds-tab\" href=\"#\">Contact</a></nav>",
+      "css": ".ds-tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;background:#161614;padding:12px;}.ds-tab{display:flex;align-items:center;justify-content:center;height:44px;border-radius:2px;border:1px solid #3a3830;background:#22211d;color:#b4ae9c;font-family:'Big Shoulders Stencil','Arial Narrow',sans-serif;font-weight:800;text-transform:uppercase;font-size:20px;letter-spacing:.08em;text-decoration:none;transition:color 150ms,border-color 150ms;}.ds-tab:hover{color:#f4f1e6;border-color:#5c584b;}.ds-tab[aria-current=page]{background:#f2c200;color:#0f0e0c;border-color:#f2c200;}.ds-tab:focus-visible{outline:3px solid #f2c200;outline-offset:3px;}"
+    },
+    {
+      "name": "Status Stamp",
+      "kind": "chip",
+      "refersTo": "status",
+      "description": "Data-derived status on a board's title row: In progress, Completed, Live.",
+      "html": "<span class=\"ds-status\">In progress</span>",
+      "css": ".ds-status{display:inline-flex;align-items:center;gap:6px;padding:2px 8px;border-radius:2px;background:#f2c200;color:#0f0e0c;font-family:Sarabun,system-ui,sans-serif;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-weight:700;}.ds-status::before{content:'';width:6px;height:6px;border-radius:9999px;background:#0f0e0c;}"
+    },
+    {
+      "name": "Site Board",
+      "kind": "card",
+      "refersTo": "site-board",
+      "description": "The unit of the system, shown on its outer enamel board: tape, stencil project name, status, bilingual ruled spec rows; no frame of its own.",
+      "html": "<article class=\"ds-board\"><span class=\"ds-tape\"></span><div class=\"ds-board-body\"><div class=\"ds-board-head\"><h4 class=\"ds-board-title\">Company Name</h4><span class=\"ds-status\">In progress</span></div><div class=\"ds-row\"><span class=\"ds-row-label\">Period<span lang=\"th\" class=\"ds-th\">\u0e23\u0e30\u0e22\u0e30\u0e40\u0e27\u0e25\u0e32</span></span><span class=\"ds-row-value\">Jan 2023 - Present</span></div><div class=\"ds-row\"><span class=\"ds-row-label\">Scope<span lang=\"th\" class=\"ds-th\">\u0e02\u0e2d\u0e1a\u0e40\u0e02\u0e15\u0e07\u0e32\u0e19</span></span><ul class=\"ds-scope\"><li>Built wallet sign-in with NextAuth.</li><li>Shipped deposit and withdraw flows.</li></ul></div></div></article>",
+      "css": ".ds-board{background:#161614;padding:20px;color:#f4f1e6;font-family:Sarabun,system-ui,sans-serif;max-width:560px;}.ds-tape{display:block;height:10px;background:repeating-linear-gradient(-45deg,var(--color-safety,#f2c200) 0 14px,var(--color-tar,#0f0e0c) 14px 28px);}.ds-board-body{padding-top:16px;}.ds-board-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:16px;}.ds-board-title{margin:0;font-family:'Big Shoulders Stencil','Arial Narrow',sans-serif;font-weight:800;text-transform:uppercase;font-size:35px;line-height:.9;letter-spacing:.02em;}.ds-status{display:inline-flex;align-items:center;gap:6px;padding:2px 8px;border-radius:2px;background:#f2c200;color:#0f0e0c;font-family:Sarabun,system-ui,sans-serif;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-weight:700;}.ds-status::before{content:'';width:6px;height:6px;border-radius:9999px;background:#0f0e0c;}.ds-row{display:grid;grid-template-columns:4.75rem 1fr;align-items:baseline;gap:12px;padding:10px 0;border-top:1px solid #3a3830;}.ds-row-label{color:#b4ae9c;font-family:Sarabun,system-ui,sans-serif;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;}.ds-th{display:block;letter-spacing:normal;text-transform:none;}.ds-row-value{font-variant-numeric:tabular-nums;}.ds-scope{margin:0;padding:0;list-style:none;color:#b4ae9c;line-height:1.625;}.ds-scope li{position:relative;padding-left:20px;}.ds-scope li+li{margin-top:6px;}.ds-scope li::before{content:'';position:absolute;left:0;top:.62em;width:8px;height:8px;background:#d8a422;}"
+    },
+    {
+      "name": "Spec Row Link",
+      "kind": "custom",
+      "refersTo": "spec-row",
+      "description": "A label/value row that is a link; the value turns yellow on hover.",
+      "html": "<a class=\"ds-specrow\" href=\"#\"><span class=\"ds-specrow-label\">Email</span><span class=\"ds-specrow-value\">name@example.com</span></a>",
+      "css": ".ds-specrow{display:grid;grid-template-columns:4.75rem 1fr;align-items:baseline;gap:12px;padding:10px 0;border-top:1px solid #3a3830;text-decoration:none;font-family:Sarabun,system-ui,sans-serif;max-width:320px;}.ds-specrow-label{color:#b4ae9c;font-family:Sarabun,system-ui,sans-serif;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;}.ds-specrow-value{color:#f4f1e6;transition:color 150ms;}.ds-specrow:hover .ds-specrow-value{color:#f2c200;}.ds-specrow:focus-visible{outline:3px solid #f2c200;outline-offset:3px;}"
+    },
+    {
+      "name": "Text Input",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Work-request field: tar fill, steel border, yellow focus.",
+      "html": "<label class=\"ds-field\"><span class=\"ds-field-label\">Email address</span><input class=\"ds-input\" type=\"email\" placeholder=\"\"></label>",
+      "css": ".ds-field{display:flex;flex-direction:column;gap:6px;max-width:360px;}.ds-field-label{color:#b4ae9c;font-family:Sarabun,system-ui,sans-serif;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;}.ds-input{height:48px;padding:0 14px;border-radius:2px;border:1px solid #5c584b;background:#0f0e0c;color:#f4f1e6;font:inherit;outline:none;transition:border-color 150ms,box-shadow 150ms;}.ds-input:hover{border-color:#b4ae9c;}.ds-input:focus{border-color:#f2c200;box-shadow:0 0 0 3px rgb(242 194 0/.2);}.ds-input[aria-invalid=true]{border-color:#ff7a59;}"
+    },
+    {
+      "name": "Skill Plates",
+      "kind": "chip",
+      "refersTo": "skill",
+      "description": "Amber stencil text plates in a 6px-seamed wrapping row.",
+      "html": "<ul class=\"ds-skills\"><li class=\"ds-skill\">React</li><li class=\"ds-skill\">Next.js</li><li class=\"ds-skill\">TypeScript</li><li class=\"ds-skill\">Tailwind CSS</li></ul>",
+      "css": ".ds-skills{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:12px;list-style:none;background:#161614;}.ds-skill{padding:8px 14px;border-radius:2px;border:1px solid #3a3830;background:#22211d;color:#d8a422;font-family:'Big Shoulders Stencil','Arial Narrow',sans-serif;font-weight:800;text-transform:uppercase;font-weight:700;font-size:20px;line-height:1;letter-spacing:.04em;}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Site Board",
+    "overview": "Every piece of work is posted the way a Thai construction site posts its project board: a black enamel panel, chevron hazard tape along the top edge, the project name in stencil, then a ruled label/value table giving the period and the scope, with a yellow status tag. The profile is the contractor's licence board; the four tabs are yellow-and-black enamel plates; the contact form is a work request. The board is the unit of the whole system. Only the two outer boards (licence and tab board) carry a frame; the site boards posted inside the tab board are unframed, made only of their tape and their ruled spec rows.\n\nThe surface is dark, flat and hard-edged. Depth comes from the tone step between asphalt ground, enamel board and raised enamel, and from 1px steel rules, not from glow or soft cards. Colour works in two warm tiers. Safety yellow signals: the hazard tape, the active tab, the action plates and the status stamps. Amber gold marks: the role line, service icons, Known For titles, skill plates, scope bullets, contact icons and link arrows. Everything else is off-white paint on black. Density is that of a spec sheet: short rows, tabular numerals, wide stencil headings over compact Sarabun text.\n\nThe system replaces the earlier dark developer template of rounded, glowing cards; it does not return to it.",
+    "keyCharacteristics": [
+      "Board as the single container: outer boards in enamel with a 1px steel rule and 2px corners; inner site boards are tape plus spec rules, no frame.",
+      "Stencil display face (Big Shoulders Stencil, 800, uppercase) over Sarabun body; site-board labels are bilingual, English over Thai.",
+      "Provenance rows: every board states its facts as ruled label/value rows.",
+      "Two warm tiers only: safety yellow signals, amber gold marks.",
+      "Flat at rest; motion is short, mechanical and switched off under reduced motion."
+    ],
+    "rules": [
+      {
+        "name": "The Signal And Mark Rule",
+        "body": "Yellow signals, amber marks. Safety yellow is for what is live or actionable: tape, the active tab, action plates, status stamps and interactive states. Amber gold is for secondary marks that identify rather than call: titles, icons, bullets, skill plates, arrows. No third accent hue is introduced. (Error orange exists only on an invalid field.)",
+        "section": "colors"
+      },
+      {
+        "name": "The Black On Yellow Rule",
+        "body": "Anything filled with safety yellow carries Tar text, never white or paint.",
+        "section": "colors"
+      },
+      {
+        "name": "The Stencil Is For Names Rule",
+        "body": "Stencil type is used for names, plates and the one lead statement that opens a tab: tab titles, section titles, project names, the person's name, plate and skill labels. Descriptions, scope lines, labels and table values are Sarabun.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tabular Facts Rule",
+        "body": "Spec values and numbers (periods, age, the 404 code) use tabular numerals so dates align down a board.",
+        "section": "typography"
+      },
+      {
+        "name": "The One Grid Rule",
+        "body": "Every site board uses the same internals: tape, title row with status at the right, then ruled spec rows. New content is a new board in that shape, not a new card style.",
+        "section": "layout"
+      },
+      {
+        "name": "The Tone Not Glow Rule",
+        "body": "Separation comes from the asphalt / enamel / raised-enamel step, steel rules and tape. Boards carry no shadow and nothing glows.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Hard Corner Rule",
+        "body": "No rectangle rounds past 2px. Round is reserved for the status dot.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "**Do** post new content as a site board: tape on top, stencil title, status at the right of the title row, then ruled spec rows with bilingual labels.",
+      "**Do** keep every rectangle at 2px corners; frame only the outer boards and plates with a 1px Steel rule.",
+      "**Do** put Tar text on anything filled with Safety Yellow.",
+      "**Do** derive status words from the data (period, live URL); never write a status by hand.",
+      "**Do** use Safety Yellow for what is live or actionable and Amber Gold for identifying marks.",
+      "**Do** honour reduced motion: the global rule collapses every animation and transition to 0.01ms."
+    ],
+    "donts": [
+      "**Don't** bring back rounded, glowing dark cards or soft drop shadows on boards; that is the template this system replaced.",
+      "**Don't** introduce a third accent hue beside Safety Yellow and Amber Gold; error orange stays on invalid fields.",
+      "**Don't** frame a site board inside an outer board; the tape and spec rules are its edge.",
+      "**Don't** set descriptions, scope lines or table values in the stencil face.",
+      "**Don't** add a shadow to anything but an action plate."
+    ]
+  }
+}
