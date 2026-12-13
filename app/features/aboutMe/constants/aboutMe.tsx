@@ -19,9 +19,9 @@ const DesignIcon = dynamic(() => import("@/icons/DesignIcon"));
 const ServerIcon = dynamic(() => import("@/icons/ServerIcon"));
 const AntDesignIcon = dynamic(() => import("@/icons/AntDesignIcon"));
 
-const width = "50px";
-const height = "50px";
-const fill = "#efc576";
+const width = "32px";
+const height = "32px";
+const fill = "currentColor";
 
 interface ISKills {
   icon: ReactElement;

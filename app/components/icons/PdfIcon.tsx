@@ -2,7 +2,7 @@ import { SVGProps } from "react";
 
 const PdfIcon = (props: SVGProps<SVGSVGElement>) => {
   return (
-    <svg
+    <svg aria-hidden="true"
       height={props.height || "200px"}
       width={props.width || "200px"}
       version="1.1"
@@ -11,7 +11,7 @@ const PdfIcon = (props: SVGProps<SVGSVGElement>) => {
       xmlnsXlink="http://www.w3.org/1999/xlink"
       viewBox="0 0 309.267 309.267"
       xmlSpace="preserve"
-      fill="#000000"
+      fill="currentColor"
       {...props}
     >
       <g>

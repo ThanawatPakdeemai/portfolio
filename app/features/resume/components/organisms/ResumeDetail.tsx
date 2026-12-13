@@ -5,30 +5,28 @@ const DownloadIcon = dynamic(() => import("@/icons/DownloadIcon"));
 
 const ResumeDetail = () => {
   return (
-    <div className="p-6">
-      <div className="flex items-center justify-between">
-        <h2 className="font-Roboto_Slab text-3xl text-white">Resume</h2>
-        <a
-          href={"/document/Resume-ThanawatPakdeemai.pdf"}
-          target="_blank"
-          // download="random_file.pdf"
-          rel="noopener noreferrer"
-        >
-          <button className="btn-download group">
-            <DownloadIcon
-              width={20}
-              height={20}
-              className="text-yellow-primary group-hover:text-black-second"
-            />
-            <p className="group-hover:text-black-second hidden text-[clamp(0.75rem,2.5vw,1rem)] text-white min-[380px]:block min-[380px]:w-min min-[500px]:w-auto">
-              Download CV/Resume
+    <>
+      <section className="hero-banner">
+        <div className="container hero-banner__grid">
+          <h1>Resume</h1>
+          <div className="hero-banner__aside">
+            <p className="lead">
+              Frontend work at Kos Design and Swift Dynamics since June 2022.
             </p>
-          </button>
-        </a>
-      </div>
-      <span className="bg-yellow-primary my-4 inline-block h-1.5 w-21.25 rounded-xs"></span>
+            <a
+              className="btn"
+              href={"/document/Resume-ThanawatPakdeemai.pdf"}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <DownloadIcon width={20} height={20} />
+              Download CV/Resume
+            </a>
+          </div>
+        </div>
+      </section>
       <Timeline />
-    </div>
+    </>
   );
 };
 

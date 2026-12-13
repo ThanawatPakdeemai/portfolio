@@ -2,17 +2,17 @@ import { SVGProps } from "react";
 
 const ContactIcon = (props: SVGProps<SVGSVGElement>) => {
   return (
-    <svg
+    <svg aria-hidden="true"
       xmlns="http://www.w3.org/2000/svg"
       width={props.width || "200"}
       height={props.height || "200"}
       viewBox="0 0 24 24"
-      fill={props.fill || "#000000"}
+      fill={props.fill || "currentColor"}
       {...props}
     >
       <g
         fill="none"
-        stroke={props.stroke || "#000000"}
+        stroke={props.stroke || "currentColor"}
         strokeLinecap="round"
         strokeLinejoin="round"
         strokeWidth="1.5"

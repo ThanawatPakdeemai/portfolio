@@ -8,7 +8,7 @@ import {
 
 export const EXPERIENCE_DATA: IExperience = {
   title: "Experience",
-  icon: <WorkIcon width={22} height={22} fill="#efc576" />,
+  icon: <WorkIcon width={22} height={22} fill="currentColor" />,
   data: [
     {
       company: "Kos Design Co., Ltd.",
@@ -87,7 +87,7 @@ export const EXPERIENCE_DATA: IExperience = {
 
 export const EDUCATTION_DATA: IEducation = {
   title: "Education",
-  icon: <EducationIcon width={22} height={22} fill="#efc576" />,
+  icon: <EducationIcon width={22} height={22} fill="currentColor" />,
   university: "Prince of Songkla University, Hat Yai",
   duration: "2017 - 2021",
   degree: "Bachelor of Science; Major: Computer Science",
@@ -95,7 +95,7 @@ export const EDUCATTION_DATA: IEducation = {
 
 export const SKILLS_DATA: ISkills = {
   title: "Skills",
-  icon: <EducationIcon width={22} height={22} fill="#efc576" />,
+  icon: <EducationIcon width={22} height={22} fill="currentColor" />,
   data: [
     "JaveScript/TypeScript",
     "Next.js",

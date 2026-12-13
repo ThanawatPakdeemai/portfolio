@@ -12,24 +12,29 @@ const CardPreview = ({
   priority = false,
 }: ICardPreviewProps) => {
   return (
-    <Link href={href} target="_blank" rel="noopener noreferrer">
-      <div className="card-preview">
-        <Image
-          src={imageSrc}
-          alt={altText}
-          width={width}
-          height={height}
-          priority={priority}
-          fetchPriority={priority ? "high" : "auto"}
-          loading={priority ? "eager" : "lazy"}
-          placeholder="blur"
-          blurDataURL="/other/Image-not-found.png"
-        />
-        <div className="info cursor-pointer font-semibold">
-          <EyeIcon width={30} height={30} stroke="#efc576" className="mb-2.5" />
-          <p className="text-white">Live Preview</p>
-        </div>
-      </div>
+    <Link
+      href={href}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="shot"
+      data-kind="product"
+    >
+      <Image
+        src={imageSrc}
+        alt={altText}
+        width={width}
+        height={height}
+        sizes="(min-width: 60rem) 60vw, 100vw"
+        priority={priority}
+        fetchPriority={priority ? "high" : "auto"}
+        loading={priority ? "eager" : "lazy"}
+        placeholder="blur"
+        blurDataURL="/other/Image-not-found.png"
+      />
+      <span className="shot__info">
+        <EyeIcon width={24} height={24} stroke="currentColor" />
+        Live Preview
+      </span>
     </Link>
   );
 };

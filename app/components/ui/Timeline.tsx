@@ -5,78 +5,47 @@ import {
 
 const Timeline = () => {
   return (
-    <div>
+    <>
       {/* Experience Section */}
-      <div className="flex items-center">
-        <div className="icon-group">{EXPERIENCE_DATA.icon}</div>
-        <h2 className="pl-4 text-2xl font-medium text-white">
-          {EXPERIENCE_DATA.title}
-        </h2>
-      </div>
+      <section className="section section--tight">
+        <div className="container">
+          <h2 className="section__head timeline__head">
+            <span className="timeline__icon">{EXPERIENCE_DATA.icon}</span>
+            {EXPERIENCE_DATA.title}
+          </h2>
+          <ol className="timeline">
+            {EXPERIENCE_DATA.data.map((_elm, _index) => (
+              <li className="timeline__entry" key={_index}>
+                <div className="timeline__when">
+                  <h3>{_elm.company}</h3>
+                  <p className="timeline__time">{_elm.duration.toLowerCase()}</p>
+                </div>
+                <ul className="timeline__tasks">
+                  {_elm.detail.map((_detailItem, _detailIndex) => (
+                    <li key={_detailIndex}>{_detailItem.task}</li>
+                  ))}
+                </ul>
+              </li>
+            ))}
+          </ol>
 
-      <span className="icon-line" />
-
-      <ul className="sessions">
-        {EXPERIENCE_DATA.data.map((_elm, _index) => {
-          return (
-            <li className="dot" key={_index}>
-              <div className="company">{_elm.company}</div>
-              <div className="time">{_elm.duration}</div>
-
-              <ul className="sub-detail">
-                {_elm.detail.map((_detailItem, _detailIndex) => {
-                  return <li key={_detailIndex}>{_detailItem.task}</li>;
-                })}
-              </ul>
-            </li>
-          );
-        })}
-      </ul>
-
-      {/* Education Section */}
-      <div className="mt-8 flex items-center">
-        <div className="icon-group">{EDUCATTION_DATA.icon}</div>
-        <h2 className="pl-4 text-2xl font-medium text-white">
-          {EDUCATTION_DATA.title}
-        </h2>
-      </div>
-
-      <span className="icon-line" />
-
-      <ul className="sessions">
-        <li className="dot">
-          <div className="company">{EDUCATTION_DATA.university}</div>
-
-          <div className="time">{EDUCATTION_DATA.duration}</div>
-
-          <ul className="sub-detail">
-            <li>{EDUCATTION_DATA.degree}</li>
-          </ul>
-        </li>
-      </ul>
-
-      {/* Skills Section */}
-      {/*
-      <div className="mt-8 flex items-center">
-        <div className="icon-group">{SKILLS_DATA.icon}</div>
-        <h2 className="pl-4 text-2xl font-medium text-white">
-          {SKILLS_DATA.title}
-        </h2>
-      </div>
-
-      <span className="icon-line" />
-
-      <ul className="sessions">
-        <li className="dot">
-          <ul className="sub-detail grid grid-cols-5">
-            {SKILLS_DATA.data.map((_item, _index) => {
-              return <li key={_index}>{_item}</li>;
-            })}
-          </ul>
-        </li>
-      </ul>
-      */}
-    </div>
+          {/* Education Section */}
+          <h2 className="section__head timeline__head timeline__head--next">
+            <span className="timeline__icon">{EDUCATTION_DATA.icon}</span>
+            {EDUCATTION_DATA.title}
+          </h2>
+          <div className="timeline">
+            <div className="timeline__entry">
+              <div className="timeline__when">
+                <h3>{EDUCATTION_DATA.university}</h3>
+                <p className="timeline__time">{EDUCATTION_DATA.duration}</p>
+              </div>
+              <p className="timeline__degree">{EDUCATTION_DATA.degree}</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </>
   );
 };
 

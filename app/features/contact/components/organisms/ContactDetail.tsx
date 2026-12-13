@@ -9,10 +9,28 @@ import WarningIcon from "@/components/icons/WarningIcon";
 import { zodResolver } from "@hookform/resolvers/zod";
 import toast, { Toaster } from "react-hot-toast";
 import { sendEmailAction } from "@/features/contact/hooks/useContactUs";
-import PdfIcon from "@/app/components/icons/PdfIcon";
+import { SOCIAL_DATA } from "@/constants/social";
 
 const SendIcon = dynamic(() => import("@/icons/SendIcon"));
 const LoadingIcon = dynamic(() => import("@/icons/LoadingIcon"));
+
+const TOAST_STYLE = {
+  background: "var(--color-paper-3)",
+  color: "var(--color-ink)",
+};
+
+const CONTACT_LINKS = SOCIAL_DATA.filter((_s) => _s.title !== "Age");
+
+const FieldError = ({ id, message }: { id: string; message?: string }) => (
+  <p className="field__error" id={id} aria-live="polite">
+    {message && (
+      <>
+        <WarningIcon width={18} height={18} stroke="currentColor" />
+        {message}
+      </>
+    )}
+  </p>
+);
 
 const ContactDetail = () => {
   const form = useRef<HTMLFormElement>(null);
@@ -33,117 +51,124 @@ const ContactDetail = () => {
     const result = await sendEmailAction(data);
 
     if (result?.success) {
-      toast.success("Send Email Successfully ", {
-        style: {
-          background: "#313131",
-          color: "#fff",
-        },
-      });
+      toast.success("Send Email Successfully ", { style: TOAST_STYLE });
       reset();
     } else {
-      toast.error("Send Email Failed", {
-        style: {
-          background: "#313131",
-          color: "#fff",
-        },
-      });
+      toast.error("Send Email Failed", { style: TOAST_STYLE });
     }
 
     setLoading(false);
   };
 
   return (
-    <div className="h-full p-6">
-      <form ref={form} onSubmit={handleSubmit(onSubmit)}>
-        <h2 className="font-Roboto_Slab text-3xl text-white">Contact</h2>
-        <span className="bg-yellow-primary my-4 inline-block h-1.5 w-21.25 rounded-xs"></span>
-        <input
-          className="input mb-6"
-          placeholder="Subject"
-          type="text"
-          {...register("subject")}
-        />
-        {errors?.subject && (
-          <p className="text-yellow-primary -mt-4 mb-2 flex items-center gap-1.5">
-            <WarningIcon width={18} height={18} stroke="#efc576" />
-            {errors.subject.message}
+    <section className="hero-counter">
+      <div className="container hero-counter__grid">
+        <div className="hero-counter__text">
+          <h1>Contact</h1>
+          <p className="lead">
+            The form sends an email to pkt.thanawat@gmail.com.
           </p>
-        )}
-        <div className="mb-6 flex h-auto w-full flex-col justify-between gap-6 md:flex-row">
-          <div className="flex w-full flex-col">
-            <input
-              className="input"
-              placeholder="Full name"
-              type="text"
-              {...register("full_name")}
-            />
-            {errors?.full_name && (
-              <p className="text-yellow-primary mt-3 flex items-center gap-1.5">
-                <WarningIcon width={18} height={18} stroke="#efc576" />
-                {errors.full_name.message}
-              </p>
-            )}
-          </div>
-          <div className="flex w-full flex-col">
-            <input
-              className="input"
-              placeholder="Email Address"
-              type="text"
-              {...register("email")}
-            />
-            {errors?.email && (
-              <p className="text-yellow-primary mt-3 flex items-center gap-1.5">
-                <WarningIcon width={18} height={18} stroke="#efc576" />
-                {errors.email.message}
-              </p>
-            )}
-          </div>
+          <dl className="facts">
+            {CONTACT_LINKS.map((_s) => (
+              <div key={_s.title} className="facts__row">
+                <dt>{_s.title}</dt>
+                <dd>
+                  <a
+                    href={_s.value}
+                    target={_s.value.startsWith("http") ? "_blank" : undefined}
+                    rel={
+                      _s.value.startsWith("http")
+                        ? "noopener noreferrer"
+                        : undefined
+                    }
+                  >
+                    {_s.subTitle}
+                  </a>
+                </dd>
+              </div>
+            ))}
+          </dl>
         </div>
-        <textarea
-          className="input area h-67.5!"
-          placeholder="Message"
-          {...register("message")}
-        />
-        {errors?.message && (
-          <p className="text-yellow-primary mt-2 flex items-center gap-1.5">
-            <WarningIcon width={18} height={18} stroke="#efc576" />
-            {errors.message.message}
-          </p>
-        )}
-        <button
-          type="submit"
-          className="bg-black-01 group hover:bg-yellow-primary text-yellow-primary hover:text-black-second mt-6 ml-auto flex h-10 w-25 cursor-pointer items-center justify-center gap-2.5 rounded-[10px]"
+
+        <form
+          ref={form}
+          onSubmit={handleSubmit(onSubmit)}
+          className="contact-form"
+          noValidate
         >
-          {loading ? (
-            <LoadingIcon
-              width={20}
-              height={20}
-              className="text-yellow-primary group-hover:text-black-second"
+          <div className="field">
+            <label htmlFor="subject">Subject</label>
+            <input
+              id="subject"
+              className="input"
+              type="text"
+              aria-invalid={errors?.subject ? true : undefined}
+              aria-describedby="subject-error"
+              {...register("subject")}
             />
-          ) : (
-            <SendIcon
-              width={20}
-              height={20}
-              className="text-yellow-primary group-hover:text-black-second"
+            <FieldError id="subject-error" message={errors.subject?.message} />
+          </div>
+          <div className="field-pair">
+            <div className="field">
+              <label htmlFor="full_name">Full name</label>
+              <input
+                id="full_name"
+                className="input"
+                type="text"
+                autoComplete="name"
+                aria-invalid={errors?.full_name ? true : undefined}
+                aria-describedby="full_name-error"
+                {...register("full_name")}
+              />
+              <FieldError
+                id="full_name-error"
+                message={errors.full_name?.message}
+              />
+            </div>
+            <div className="field">
+              <label htmlFor="email">Email Address</label>
+              <input
+                id="email"
+                className="input"
+                type="email"
+                inputMode="email"
+                autoComplete="email"
+                aria-invalid={errors?.email ? true : undefined}
+                aria-describedby="email-error"
+                {...register("email")}
+              />
+              <FieldError id="email-error" message={errors.email?.message} />
+            </div>
+          </div>
+          <div className="field">
+            <label htmlFor="message">Message</label>
+            <textarea
+              id="message"
+              className="input input--area"
+              rows={8}
+              aria-invalid={errors?.message ? true : undefined}
+              aria-describedby="message-error"
+              {...register("message")}
             />
-          )}
-          Send
-        </button>
-        {/* <h2 className="font-Roboto_Slab -mt-4 text-3xl text-white">Document</h2>
-        <span className="bg-yellow-primary my-4 inline-block h-1.5 w-21.25 rounded-xs"></span>
-        <div className="flex max-w-max items-center gap-4 rounded-[10px] bg-white/7 px-3 py-4">
-          <div className="bg-black-02 hover:text-yellow-primary mr-auto flex max-w-max flex-col items-center gap-2.5 rounded-lg p-2.5 font-medium text-white hover:cursor-pointer">
-            <PdfIcon width={75} height={75} />
-            <p>Resume-Thanawat.pdf</p>
+            <FieldError id="message-error" message={errors.message?.message} />
           </div>
-          <div className="bg-black-02 hover:text-yellow-primary mr-auto flex max-w-max flex-col items-center gap-2.5 rounded-lg p-2.5 font-medium text-white hover:cursor-pointer">
-            <PdfIcon width={75} height={75} />
-            <p>CV-Thanawat.pdf</p>
-          </div>
-        </div> */}
-      </form>
+          <button
+            type="submit"
+            className="btn contact-form__send"
+            disabled={loading}
+            aria-busy={loading || undefined}
+          >
+            {loading ? (
+              <LoadingIcon width={20} height={20} className="keep-motion" />
+            ) : (
+              <SendIcon width={20} height={20} />
+            )}
+            Send
+          </button>
+        </form>
+      </div>
       <Toaster position="top-right" reverseOrder={false} />
-    </div>
+    </section>
   );
 };
 

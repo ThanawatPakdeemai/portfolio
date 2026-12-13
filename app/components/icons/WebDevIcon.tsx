@@ -2,8 +2,8 @@ import { SVGProps } from "react";
 
 const WevDevIcon = (props: SVGProps<SVGSVGElement>) => {
   return (
-    <svg
-      fill={props.fill || "#000000"}
+    <svg aria-hidden="true"
+      fill={props.fill || "currentColor"}
       width={props.width || "200px"}
       height={props.height || "200px"}
       version="1.1"
@@ -12,7 +12,7 @@ const WevDevIcon = (props: SVGProps<SVGSVGElement>) => {
       xmlnsXlink="http://www.w3.org/1999/xlink"
       viewBox="0 0 419.931 419.931"
       xmlSpace="preserve"
-      stroke="#000000"
+      stroke="currentColor"
       stroke-width="0.0041993099999999995"
       className={props.className}
       {...props}

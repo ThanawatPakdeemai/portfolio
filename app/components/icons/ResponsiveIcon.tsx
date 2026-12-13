@@ -2,8 +2,8 @@ import { SVGProps } from "react";
 
 const ResponsiveIcon = (props: SVGProps<SVGSVGElement>) => {
   return (
-    <svg
-      fill={props.fill || "#000000"}
+    <svg aria-hidden="true"
+      fill={props.fill || "currentColor"}
       width={props.width || "200px"}
       height={props.height || "200px"}
       version="1.1"

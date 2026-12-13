@@ -2,8 +2,8 @@ import { SVGProps } from "react";
 
 const EmailIcon = (props: SVGProps<SVGSVGElement>) => {
   return (
-    <svg
-      fill={props.fill || "#000000"}
+    <svg aria-hidden="true"
+      fill={props.fill || "currentColor"}
       width="20px"
       height="20px"
       viewBox="0 0 0.6 0.6"

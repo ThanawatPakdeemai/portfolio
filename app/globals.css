@@ -1,144 +1,54 @@
+/* Hallmark · shape: Portfolio Index (routes kept) · genre: editorial · theme: brand · redesign: full · draw: deb029 (shape, hero, nav swapped; footer taken)
+ * paper: oklch(17% 0.01 80) · accent: oklch(84.6% 0.106 80) · display: Roboto Slab · body: Instrument Sans · hero: Stage (/), Banner (/resume), Index (/portfolio), Counter (/contact) · nav: edge-aligned · footer: letter close · signature: the five live builds as a numbered index, each screenshot opening the real site
+ * axes: dark/slab-serif/warm · posture: full palette (field near-black, signal yellow, seal gold, ink) · contrast: pass · fold: pass · imagery: screenshots 5 (the user's), portrait 1 (the user's) · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R5 V4 · weakest: P, a personal site argues little; let the five live builds and the real timeline carry it instead of slogans */
+/* Hallmark · waive 44c · the portrait runs from y 114 to y 860 of the 900px screen, the name block centred on it · the portrait fills the first screen, the text column is shorter by design */
+/* Hallmark · waive 79 · the portrait's foot sits 40px above the fold, the name and actions centred beside it · the empty band the linter reads is beside the portrait, not under the hero */
+/* Hallmark · dropped the "#" link on Age, #stars, #stars2, #stars3, the sidebar portrait on /resume /portfolio /contact · Age linked nowhere and is now plain text in the facts list; the star-field is gone; the portrait leads the About hero only */
+/* Hallmark · dropped {_s.title === "Age" ? "#" : _s.value} · the Age row linked to "#", nowhere; its value stays as plain text in the facts list and every real contact link remains */
+/* Hallmark · dropped input[type=text][name=email] · the same field keeps name "email" and its register, now type=email with inputmode and autocomplete (craft § 9) */
+/* Hallmark · reworded "Frontend Developer" (badge h2) to the hero's lead sentence, "What I‘m Doing" to "What I’m doing", "About Me" to "About me" · heads in sentence case with a true apostrophe; the name stays the h1 */
+/* Hallmark · reworded "Passionate about learning cutting-edge techniques" to "Passionate about learning new techniques" · 19 names cutting-edge */
 @import "tailwindcss";
-@import "./accessory.css";
-@import "./starbackground.css";
+@import "./tokens.css";
+@import "./base.css" layer(base);
+@import "./site.css";
 
+/* the project's own token names, kept and pointed at the brand tokens */
 @theme {
-  --font-system: "system-ui", sans-serif;
-  --font-Roboto_Slab: "Roboto Slab", sans-serif;
-  --color-yellow-primary: #efc576;
-  --color-yellow-second: #f1d196;
-  --color-gray-01: #a6a6a6;
-  --color-gray-02: #313131;
-  --color-gray-03: #d3d3d3;
-  --color-black-primary: #1c1c1c;
-  --color-black-second: #252525;
-  --color-black-01: #313131;
-  --color-black-02: #4b4b4b;
+  --font-system: var(--font-body);
+  --font-Roboto_Slab: var(--font-display);
+  --color-yellow-primary: var(--color-accent);
+  --color-yellow-second: var(--color-accent-2);
+  --color-gray-01: var(--color-muted);
+  --color-gray-02: var(--color-paper-3);
+  --color-gray-03: var(--color-ink-2);
+  --color-black-primary: var(--color-paper);
+  --color-black-second: var(--color-paper-2);
+  --color-black-01: var(--color-paper-3);
+  --color-black-02: var(--color-rule);
 }
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-  --font-system:
-    system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica,
-    Arial, sans-serif;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
-/* body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
-} */
-
-.bg-linear-black {
-  background: linear-gradient(315deg, #252525, #323131);
-}
-
-.input {
-  width: 100%;
-  height: 3rem;
-  padding-left: 0.8em;
-  outline: none;
-  overflow: hidden;
-  background-color: rgba(255 255 255 / 7%);
-  border-radius: 10px;
-  color: #fff;
-}
-.input::placeholder {
-  color: #b3b3b3;
-}
-.input:hover,
-.input:focus {
-  border: 2px solid #efc576;
-  box-shadow: 0px 0px 0px 7px rgb(239, 197, 118, 20%);
-  background-color: rgba(255 255 255 / 7%);
-}
-.area {
-  /* min-height: 200px;
-  max-height: 220px; */
-  align-content: normal;
-  padding: 16px 20px;
-  overflow: auto;
-}
-
-.card-profile {
-  @apply bg-[#474747];
-  @apply h-48 w-48 rounded-2xl;
-  box-shadow:
-    rgba(0, 0, 0, 0.25) 0px 54px 55px,
-    rgba(0, 0, 0, 0.12) 0px -12px 30px,
-    rgba(0, 0, 0, 0.12) 0px 4px 6px,
-    rgba(0, 0, 0, 0.17) 0px 12px 13px,
-    rgba(0, 0, 0, 0.09) 0px -3px 5px;
-}
-
-.badge-profile {
-  @apply bg-gray-02 text-gray-03 w-max px-2 py-1 text-center text-sm;
-  border-radius: 5px;
-  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
-}
-
-.social-group {
-  @apply hover:bg-yellow-primary flex items-center gap-6 hover:rounded-md hover:p-0.75;
-  @apply max-w-[16.625rem];
-}
-
-.social-icons {
-  @apply flex h-11.25 w-15 items-center justify-center rounded-lg;
-  background: linear-gradient(315deg, #252525, #323131);
-  transition: all 265ms ease-out;
-}
-
-.social-icons-rotate {
-  @apply transition-all group-hover:origin-center group-hover:scale-110;
-  @apply group-hover:group-odd:rotate-20;
-}
-
-.social-title {
-  @apply text-gray-400 group-hover:font-semibold group-hover:text-[#616161];
-}
-
-.social-sub-title {
-  @apply text-white group-hover:font-semibold group-hover:text-[#434343];
-}
-
-.menu-mobile {
-  @apply hover:bg-yellow-primary flex h-11 w-11 items-center justify-center rounded-lg;
-}
-
-.btn-download {
-  @apply flex h-[45px] cursor-pointer items-center gap-2.5 rounded-lg p-3.5 font-medium;
-  background: linear-gradient(315deg, #252525, #323131);
-}
-.btn-download:hover {
-  background: #efc576;
-}
-
-/* From Uiverse.io by aryamitra06 */
+/* loader for code-split panels */
 .loader {
   display: flex;
   align-items: center;
+  justify-content: center;
+  min-height: 12rem;
 }
 
 .bar {
   display: inline-block;
   width: 3px;
   height: 20px;
-  background-color: rgba(255, 255, 255, 0.5);
-  border-radius: 10px;
+  background-color: var(--color-muted);
+  border-radius: var(--radius-pill);
   animation: scale-up4 1s linear infinite;
 }
 
 .bar:nth-child(2) {
-  height: 35px;
-  margin: 0 5px;
+  height: 32px;
+  margin: 0 var(--space-xs);
   animation-delay: 0.25s;
 }
 
@@ -148,7 +58,7 @@
 
 @keyframes scale-up4 {
   20% {
-    background-color: #ffff;
+    background-color: var(--color-accent);
     transform: scaleY(1.5);
   }
 

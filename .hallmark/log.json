@@ -1,0 +1,33 @@
+[
+ {
+  "mode": "redesign",
+  "depth": "full",
+  "scope": "site",
+  "shape": "Portfolio Index",
+  "theme": "brand",
+  "axes": "dark/slab-serif/warm",
+  "hero": "Stage (/), Banner (/resume), Index (/portfolio), Counter (/contact)",
+  "nav": "edge-aligned",
+  "footer": "letter close",
+  "imagery": "screenshots 5, portrait 1 (user)",
+  "photos": [],
+  "entry": "none",
+  "fingerprint": "deb029",
+  "sections": [
+   "hero",
+   "about+facts",
+   "rows",
+   "skills index",
+   "timeline",
+   "work index",
+   "form"
+  ],
+  "signature": "five live builds as a numbered index",
+  "waived": [
+   "44c",
+   "79"
+  ],
+  "prompt": "personal frontend developer portfolio, black yellow gold",
+  "date": "2026-12-13"
+ }
+]

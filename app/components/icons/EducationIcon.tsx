@@ -2,8 +2,8 @@ import { SVGProps } from "react";
 
 const EducationIcon = (props: SVGProps<SVGSVGElement>) => {
   return (
-    <svg
-      fill={props.fill || "#000000"}
+    <svg aria-hidden="true"
+      fill={props.fill || "currentColor"}
       version="1.1"
       id="Layer_1"
       xmlns="http://www.w3.org/2000/svg"

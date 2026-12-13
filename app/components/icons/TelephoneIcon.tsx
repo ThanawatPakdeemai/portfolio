@@ -2,11 +2,11 @@ import { SVGProps } from "react";
 
 const TelephoneIcon = (props: SVGProps<SVGSVGElement>) => {
   return (
-    <svg
+    <svg aria-hidden="true"
       viewBox="0 0 24 24"
       xmlns="http://www.w3.org/2000/svg"
       fill={props.fill || "none"}
-      stroke={props.stroke || "#000000"}
+      stroke={props.stroke || "currentColor"}
       strokeWidth="1.8"
       strokeMiterlimit="10"
       className={props.className}

@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-13",
+  "lockedSystem": null,
+  "brand": "personal: Thanawat Pakdeemai, Frontend Developer",
+  "framework": "Next.js 16 app router, React 19, Tailwind v4 (@theme in app/globals.css)",
+  "fonts": ["Roboto Slab 400 via next/font (app/layout.tsx:5)", "system-ui (app/globals.css:6)"],
+  "palette": ["yellow #efc576 (app/globals.css:7)", "black #1c1c1c / #252525 (app/globals.css:12-13)"],
+  "motion": "CSS only: starbackground.css, no motion library",
+  "routes": ["/ (about)", "/resume", "/portfolio", "/contact (EmailJS server action)"],
+  "material": {
+    "photos": ["public/avatar/avatar.webp"],
+    "productShots": ["public/product/*.avif (5 projects, live Vercel URLs in app/features/portfolio/constants)"],
+    "documents": ["public/document/Resume-ThanawatPakdeemai.pdf"]
+  },
+  "preserve": ["route structure app/[pages]", "content constants in app/features/*/constants", "contact form wiring", "metadata, robots, sitemap"],
+  "devServer": "bun run dev (needs infisical for EmailJS env)",
+  "togetherKey": false
+}
