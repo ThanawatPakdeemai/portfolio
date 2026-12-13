@@ -2,14 +2,8 @@ import { IPortfolioData } from "@/features/portfolio/interfaces/portfolio.interf
 
 export const PORTFOLIO_DATA: IPortfolioData[] = [
   {
-    imageSrc: "/product/clickbait-portfolio-2.avif",
-    altText: "portfolio-resume",
-    width: 315,
-    height: 220,
-    href: "https://portfolio-ashen-zeta-16.vercel.app/",
-  },
-  {
     imageSrc: "/product/clickbait-thaicatclub.avif",
+    title: "Thai Cat Club",
     altText: "thaicatclub-resume",
     width: 315,
     height: 220,
@@ -17,6 +11,7 @@ export const PORTFOLIO_DATA: IPortfolioData[] = [
   },
   {
     imageSrc: "/product/lotto-thumbnail.avif",
+    title: "Lottery Random Easy",
     altText: "lotto-random-easy",
     width: 315,
     height: 220,
@@ -24,6 +19,7 @@ export const PORTFOLIO_DATA: IPortfolioData[] = [
   },
   {
     imageSrc: "/product/party-game-single-device.avif",
+    title: "Neon Party",
     altText: "party-game-single-device",
     width: 315,
     height: 220,
@@ -31,6 +27,7 @@ export const PORTFOLIO_DATA: IPortfolioData[] = [
   },
   {
     imageSrc: "/product/clickbait-yaekbin.avif",
+    title: "Yaek Bin",
     altText: "yaek-bin",
     width: 315,
     height: 220,
@@ -38,9 +35,18 @@ export const PORTFOLIO_DATA: IPortfolioData[] = [
   },
   {
     imageSrc: "/product/gamemath-thumbnail.avif",
+    title: "Game Mathematics",
     altText: "gamemath",
     width: 315,
     height: 220,
     href: "https://game-mathemstics.onrender.com/",
+  },
+  {
+    imageSrc: "/product/clickbait-portfolio-2.avif",
+    title: "Portfolio",
+    altText: "portfolio-resume",
+    width: 315,
+    height: 220,
+    href: "https://portfolio-ashen-zeta-16.vercel.app/",
   },
 ];

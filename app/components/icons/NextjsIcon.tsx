@@ -3,6 +3,7 @@ import { SVGProps } from "react";
 const NextjsIcon = (props: SVGProps<SVGSVGElement>) => {
   return (
     <svg
+      fill="currentColor"
       xmlns="http://www.w3.org/2000/svg"
       width={props.width || "200"}
       height={props.height || "200"}

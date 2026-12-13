@@ -5,78 +5,43 @@ import {
 
 const Timeline = () => {
   return (
-    <div>
-      {/* Experience Section */}
-      <div className="flex items-center">
-        <div className="icon-group">{EXPERIENCE_DATA.icon}</div>
-        <h2 className="pl-4 text-2xl font-medium text-white">
+    <>
+      <section aria-labelledby="experience" className="mt-10">
+        <h3 id="experience" className="section-title">
           {EXPERIENCE_DATA.title}
-        </h2>
-      </div>
-
-      <span className="icon-line" />
-
-      <ul className="sessions">
-        {EXPERIENCE_DATA.data.map((_elm, _index) => {
-          return (
-            <li className="dot" key={_index}>
-              <div className="company">{_elm.company}</div>
-              <div className="time">{_elm.duration}</div>
-
-              <ul className="sub-detail">
-                {_elm.detail.map((_detailItem, _detailIndex) => {
-                  return <li key={_detailIndex}>{_detailItem.task}</li>;
-                })}
-              </ul>
+        </h3>
+        <ol className="track mt-4">
+          {EXPERIENCE_DATA.data.map((job) => (
+            <li key={job.company}>
+              <p className="track-date">{job.duration}</p>
+              <div>
+                <h4 className="track-org">{job.company}</h4>
+                <ul className="track-tasks mt-3">
+                  {job.detail.map((d) => (
+                    <li key={d.task}>{d.task}</li>
+                  ))}
+                </ul>
+              </div>
             </li>
-          );
-        })}
-      </ul>
+          ))}
+        </ol>
+      </section>
 
-      {/* Education Section */}
-      <div className="mt-8 flex items-center">
-        <div className="icon-group">{EDUCATTION_DATA.icon}</div>
-        <h2 className="pl-4 text-2xl font-medium text-white">
+      <section aria-labelledby="education" className="mt-10">
+        <h3 id="education" className="section-title">
           {EDUCATTION_DATA.title}
-        </h2>
-      </div>
-
-      <span className="icon-line" />
-
-      <ul className="sessions">
-        <li className="dot">
-          <div className="company">{EDUCATTION_DATA.university}</div>
-
-          <div className="time">{EDUCATTION_DATA.duration}</div>
-
-          <ul className="sub-detail">
-            <li>{EDUCATTION_DATA.degree}</li>
-          </ul>
-        </li>
-      </ul>
-
-      {/* Skills Section */}
-      {/*
-      <div className="mt-8 flex items-center">
-        <div className="icon-group">{SKILLS_DATA.icon}</div>
-        <h2 className="pl-4 text-2xl font-medium text-white">
-          {SKILLS_DATA.title}
-        </h2>
-      </div>
-
-      <span className="icon-line" />
-
-      <ul className="sessions">
-        <li className="dot">
-          <ul className="sub-detail grid grid-cols-5">
-            {SKILLS_DATA.data.map((_item, _index) => {
-              return <li key={_index}>{_item}</li>;
-            })}
-          </ul>
-        </li>
-      </ul>
-      */}
-    </div>
+        </h3>
+        <ol className="track mt-4">
+          <li>
+            <p className="track-date">{EDUCATTION_DATA.duration}</p>
+            <div>
+              <h4 className="track-org">{EDUCATTION_DATA.university}</h4>
+              <p className="text-parchment-dim mt-2">{EDUCATTION_DATA.degree}</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+    </>
   );
 };
 

@@ -1,22 +1,32 @@
 "use client";
 
-import { useRef, useState } from "react";
-import dynamic from "next/dynamic";
-import { useForm } from "react-hook-form";
+import { useState } from "react";
+import { useForm, FieldError } from "react-hook-form";
 import { FORM_SCHEMA_CONTACT } from "@/constants/regex";
 import { TFormValues } from "@/features/contact/interfaces/contact.interface";
 import WarningIcon from "@/components/icons/WarningIcon";
+import SendIcon from "@/icons/SendIcon";
+import LoadingIcon from "@/icons/LoadingIcon";
 import { zodResolver } from "@hookform/resolvers/zod";
 import toast, { Toaster } from "react-hot-toast";
 import { sendEmailAction } from "@/features/contact/hooks/useContactUs";
-import PdfIcon from "@/app/components/icons/PdfIcon";
 
-const SendIcon = dynamic(() => import("@/icons/SendIcon"));
-const LoadingIcon = dynamic(() => import("@/icons/LoadingIcon"));
+const TOAST_STYLE = {
+  background: "#1e180f",
+  color: "#f3e6c4",
+  border: "1px solid #6e5524",
+};
+
+const ErrorText = ({ id, error }: { id: string; error?: FieldError }) =>
+  error ? (
+    <p id={id} className="field-error" role="alert">
+      <WarningIcon width={16} height={16} stroke="currentColor" fill="currentColor" />
+      {error.message}
+    </p>
+  ) : null;
 
 const ContactDetail = () => {
-  const form = useRef<HTMLFormElement>(null);
-  const [loading, setLoading] = useState<boolean>(false);
+  const [loading, setLoading] = useState(false);
 
   const {
     register,
@@ -29,120 +39,102 @@ const ContactDetail = () => {
 
   const onSubmit = async (data: TFormValues) => {
     setLoading(true);
-
-    const result = await sendEmailAction(data);
-
-    if (result?.success) {
-      toast.success("Send Email Successfully ", {
-        style: {
-          background: "#313131",
-          color: "#fff",
-        },
+    try {
+      const result = await sendEmailAction(data);
+      if (!result?.success) throw new Error("send failed");
+      toast.success("Message sent. I'll reply by email soon.", {
+        style: TOAST_STYLE,
       });
       reset();
-    } else {
-      toast.error("Send Email Failed", {
-        style: {
-          background: "#313131",
-          color: "#fff",
-        },
+    } catch {
+      toast.error("Couldn't send. Please try again, or email me directly.", {
+        style: TOAST_STYLE,
       });
+    } finally {
+      setLoading(false);
     }
-
-    setLoading(false);
   };
 
+  const fieldProps = (name: keyof TFormValues) => ({
+    id: name,
+    "aria-invalid": errors[name] ? true : undefined,
+    "aria-describedby": errors[name] ? `${name}-error` : undefined,
+    ...register(name),
+  });
+
   return (
-    <div className="h-full p-6">
-      <form ref={form} onSubmit={handleSubmit(onSubmit)}>
-        <h2 className="font-Roboto_Slab text-3xl text-white">Contact</h2>
-        <span className="bg-yellow-primary my-4 inline-block h-1.5 w-21.25 rounded-xs"></span>
-        <input
-          className="input mb-6"
-          placeholder="Subject"
-          type="text"
-          {...register("subject")}
-        />
-        {errors?.subject && (
-          <p className="text-yellow-primary -mt-4 mb-2 flex items-center gap-1.5">
-            <WarningIcon width={18} height={18} stroke="#efc576" />
-            {errors.subject.message}
-          </p>
-        )}
-        <div className="mb-6 flex h-auto w-full flex-col justify-between gap-6 md:flex-row">
-          <div className="flex w-full flex-col">
+    <div className="p-5 sm:p-8">
+      <p className="text-parchment-dim max-w-[60ch]">
+        Hiring, or need a website built? Leave a note and I&rsquo;ll answer by
+        email.
+      </p>
+      <form
+        onSubmit={handleSubmit(onSubmit)}
+        noValidate
+        className="slip mt-6 flex flex-col gap-5"
+      >
+        <div className="slip-head">
+          <h3 className="font-display text-2xl font-extrabold tracking-[0.04em] uppercase">
+            Message slip
+          </h3>
+          <span className="hidden text-xs font-semibold tracking-[0.08em] text-[#5c4a26] uppercase sm:inline">
+            Replies by email
+          </span>
+        </div>
+        <div className="field">
+          <label htmlFor="subject" className="field-label">
+            Subject
+          </label>
+          <input className="input" type="text" {...fieldProps("subject")} />
+          <ErrorText id="subject-error" error={errors.subject} />
+        </div>
+        <div className="grid gap-5 md:grid-cols-2">
+          <div className="field">
+            <label htmlFor="full_name" className="field-label">
+              Full name
+            </label>
             <input
               className="input"
-              placeholder="Full name"
               type="text"
-              {...register("full_name")}
+              autoComplete="name"
+              {...fieldProps("full_name")}
             />
-            {errors?.full_name && (
-              <p className="text-yellow-primary mt-3 flex items-center gap-1.5">
-                <WarningIcon width={18} height={18} stroke="#efc576" />
-                {errors.full_name.message}
-              </p>
-            )}
+            <ErrorText id="full_name-error" error={errors.full_name} />
           </div>
-          <div className="flex w-full flex-col">
+          <div className="field">
+            <label htmlFor="email" className="field-label">
+              Email address
+            </label>
             <input
               className="input"
-              placeholder="Email Address"
-              type="text"
-              {...register("email")}
+              type="email"
+              autoComplete="email"
+              {...fieldProps("email")}
             />
-            {errors?.email && (
-              <p className="text-yellow-primary mt-3 flex items-center gap-1.5">
-                <WarningIcon width={18} height={18} stroke="#efc576" />
-                {errors.email.message}
-              </p>
-            )}
+            <ErrorText id="email-error" error={errors.email} />
           </div>
         </div>
-        <textarea
-          className="input area h-67.5!"
-          placeholder="Message"
-          {...register("message")}
-        />
-        {errors?.message && (
-          <p className="text-yellow-primary mt-2 flex items-center gap-1.5">
-            <WarningIcon width={18} height={18} stroke="#efc576" />
-            {errors.message.message}
-          </p>
-        )}
+        <div className="field">
+          <label htmlFor="message" className="field-label">
+            Message
+          </label>
+          <textarea className="input area" {...fieldProps("message")} />
+          <ErrorText id="message-error" error={errors.message} />
+        </div>
         <button
           type="submit"
-          className="bg-black-01 group hover:bg-yellow-primary text-yellow-primary hover:text-black-second mt-6 ml-auto flex h-10 w-25 cursor-pointer items-center justify-center gap-2.5 rounded-[10px]"
+          disabled={loading}
+          className="btn-ink self-end sm:min-w-44"
         >
           {loading ? (
-            <LoadingIcon
-              width={20}
-              height={20}
-              className="text-yellow-primary group-hover:text-black-second"
-            />
+            <LoadingIcon width={20} height={20} aria-hidden="true" />
           ) : (
-            <SendIcon
-              width={20}
-              height={20}
-              className="text-yellow-primary group-hover:text-black-second"
-            />
+            <SendIcon width={20} height={20} aria-hidden="true" />
           )}
-          Send
+          {loading ? "Sending" : "Send message"}
         </button>
-        {/* <h2 className="font-Roboto_Slab -mt-4 text-3xl text-white">Document</h2>
-        <span className="bg-yellow-primary my-4 inline-block h-1.5 w-21.25 rounded-xs"></span>
-        <div className="flex max-w-max items-center gap-4 rounded-[10px] bg-white/7 px-3 py-4">
-          <div className="bg-black-02 hover:text-yellow-primary mr-auto flex max-w-max flex-col items-center gap-2.5 rounded-lg p-2.5 font-medium text-white hover:cursor-pointer">
-            <PdfIcon width={75} height={75} />
-            <p>Resume-Thanawat.pdf</p>
-          </div>
-          <div className="bg-black-02 hover:text-yellow-primary mr-auto flex max-w-max flex-col items-center gap-2.5 rounded-lg p-2.5 font-medium text-white hover:cursor-pointer">
-            <PdfIcon width={75} height={75} />
-            <p>CV-Thanawat.pdf</p>
-          </div>
-        </div> */}
       </form>
-      <Toaster position="top-right" reverseOrder={false} />
+      <Toaster position="top-right" />
     </div>
   );
 };

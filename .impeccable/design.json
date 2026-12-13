@@ -1,0 +1,517 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-13T09:39:25+00:00",
+  "title": "Design System: Thanawat Pakdeemai Portfolio",
+  "extensions": {
+    "colorMeta": {
+      "lacquer": {
+        "role": "neutral",
+        "displayName": "Black Lacquer",
+        "canonical": "oklch(15.1% 0.007 79)",
+        "tonalRamp": [
+          "oklch(15% 0.001 79)",
+          "oklch(26% 0.005 79)",
+          "oklch(38% 0.007 79)",
+          "oklch(49% 0.007 79)",
+          "oklch(61% 0.007 79)",
+          "oklch(72% 0.007 79)",
+          "oklch(84% 0.005 79)",
+          "oklch(95% 0.001 79)"
+        ]
+      },
+      "counter": {
+        "role": "neutral",
+        "displayName": "Counter Wood",
+        "canonical": "oklch(18.0% 0.013 78)",
+        "tonalRamp": [
+          "oklch(15% 0.003 78)",
+          "oklch(26% 0.009 78)",
+          "oklch(38% 0.013 78)",
+          "oklch(49% 0.013 78)",
+          "oklch(61% 0.013 78)",
+          "oklch(72% 0.013 78)",
+          "oklch(84% 0.009 78)",
+          "oklch(95% 0.003 78)"
+        ]
+      },
+      "counter-raised": {
+        "role": "neutral",
+        "displayName": "Raised Counter",
+        "canonical": "oklch(21.3% 0.019 78)",
+        "tonalRamp": [
+          "oklch(15% 0.004 78)",
+          "oklch(26% 0.013 78)",
+          "oklch(38% 0.019 78)",
+          "oklch(49% 0.019 78)",
+          "oklch(61% 0.019 78)",
+          "oklch(72% 0.019 78)",
+          "oklch(84% 0.013 78)",
+          "oklch(95% 0.004 78)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Board Ink",
+        "canonical": "oklch(16.6% 0.016 82)",
+        "tonalRamp": [
+          "oklch(15% 0.003 82)",
+          "oklch(26% 0.010 82)",
+          "oklch(38% 0.016 82)",
+          "oklch(49% 0.016 82)",
+          "oklch(61% 0.016 82)",
+          "oklch(72% 0.016 82)",
+          "oklch(84% 0.010 82)",
+          "oklch(95% 0.003 82)"
+        ]
+      },
+      "brass": {
+        "role": "secondary",
+        "displayName": "Brass Rim",
+        "canonical": "oklch(54.4% 0.089 81)",
+        "tonalRamp": [
+          "oklch(15% 0.018 81)",
+          "oklch(26% 0.059 81)",
+          "oklch(38% 0.089 81)",
+          "oklch(49% 0.089 81)",
+          "oklch(61% 0.089 81)",
+          "oklch(72% 0.089 81)",
+          "oklch(84% 0.059 81)",
+          "oklch(95% 0.018 81)"
+        ]
+      },
+      "brass-light": {
+        "role": "secondary",
+        "displayName": "Polished Brass",
+        "canonical": "oklch(73.1% 0.114 85)",
+        "tonalRamp": [
+          "oklch(15% 0.023 85)",
+          "oklch(26% 0.075 85)",
+          "oklch(38% 0.114 85)",
+          "oklch(49% 0.114 85)",
+          "oklch(61% 0.114 85)",
+          "oklch(72% 0.114 85)",
+          "oklch(84% 0.075 85)",
+          "oklch(95% 0.023 85)"
+        ]
+      },
+      "brass-deep": {
+        "role": "secondary",
+        "displayName": "Tarnished Brass",
+        "canonical": "oklch(46.5% 0.074 82)",
+        "tonalRamp": [
+          "oklch(15% 0.015 82)",
+          "oklch(26% 0.049 82)",
+          "oklch(38% 0.074 82)",
+          "oklch(49% 0.074 82)",
+          "oklch(61% 0.074 82)",
+          "oklch(72% 0.074 82)",
+          "oklch(84% 0.049 82)",
+          "oklch(95% 0.015 82)"
+        ]
+      },
+      "gold": {
+        "role": "primary",
+        "displayName": "Gold Leaf",
+        "canonical": "oklch(74.7% 0.132 84)",
+        "tonalRamp": [
+          "oklch(15% 0.026 84)",
+          "oklch(26% 0.087 84)",
+          "oklch(38% 0.132 84)",
+          "oklch(49% 0.132 84)",
+          "oklch(61% 0.132 84)",
+          "oklch(72% 0.132 84)",
+          "oklch(84% 0.087 84)",
+          "oklch(95% 0.026 84)"
+        ]
+      },
+      "gold-bright": {
+        "role": "primary",
+        "displayName": "Pure Yellow Gold",
+        "canonical": "oklch(85.0% 0.147 89)",
+        "tonalRamp": [
+          "oklch(15% 0.029 89)",
+          "oklch(26% 0.097 89)",
+          "oklch(38% 0.147 89)",
+          "oklch(49% 0.147 89)",
+          "oklch(61% 0.147 89)",
+          "oklch(72% 0.147 89)",
+          "oklch(84% 0.097 89)",
+          "oklch(95% 0.029 89)"
+        ]
+      },
+      "gold-lit": {
+        "role": "primary",
+        "displayName": "Lamp-Lit Gold",
+        "canonical": "oklch(89.4% 0.139 90)",
+        "tonalRamp": [
+          "oklch(15% 0.028 90)",
+          "oklch(26% 0.091 90)",
+          "oklch(38% 0.139 90)",
+          "oklch(49% 0.139 90)",
+          "oklch(61% 0.139 90)",
+          "oklch(72% 0.139 90)",
+          "oklch(84% 0.091 90)",
+          "oklch(95% 0.028 90)"
+        ]
+      },
+      "parchment": {
+        "role": "neutral",
+        "displayName": "Parchment",
+        "canonical": "oklch(92.7% 0.047 90)",
+        "tonalRamp": [
+          "oklch(15% 0.009 90)",
+          "oklch(26% 0.031 90)",
+          "oklch(38% 0.047 90)",
+          "oklch(49% 0.047 90)",
+          "oklch(61% 0.047 90)",
+          "oklch(72% 0.047 90)",
+          "oklch(84% 0.031 90)",
+          "oklch(95% 0.009 90)"
+        ]
+      },
+      "parchment-dim": {
+        "role": "neutral",
+        "displayName": "Dim Parchment",
+        "canonical": "oklch(74.0% 0.047 84)",
+        "tonalRamp": [
+          "oklch(15% 0.009 84)",
+          "oklch(26% 0.031 84)",
+          "oklch(38% 0.047 84)",
+          "oklch(49% 0.047 84)",
+          "oklch(61% 0.047 84)",
+          "oklch(72% 0.047 84)",
+          "oklch(84% 0.031 84)",
+          "oklch(95% 0.009 84)"
+        ]
+      },
+      "slip-ink-muted": {
+        "role": "neutral",
+        "displayName": "Receipt Ink, Muted",
+        "canonical": "oklch(41.9% 0.058 83)",
+        "tonalRamp": [
+          "oklch(15% 0.012 83)",
+          "oklch(26% 0.038 83)",
+          "oklch(38% 0.058 83)",
+          "oklch(49% 0.058 83)",
+          "oklch(61% 0.058 83)",
+          "oklch(72% 0.058 83)",
+          "oklch(84% 0.038 83)",
+          "oklch(95% 0.012 83)"
+        ]
+      },
+      "slip-ink-body": {
+        "role": "neutral",
+        "displayName": "Receipt Ink, Body",
+        "canonical": "oklch(32.4% 0.033 79)",
+        "tonalRamp": [
+          "oklch(15% 0.007 79)",
+          "oklch(26% 0.022 79)",
+          "oklch(38% 0.033 79)",
+          "oklch(49% 0.033 79)",
+          "oklch(61% 0.033 79)",
+          "oklch(72% 0.033 79)",
+          "oklch(84% 0.022 79)",
+          "oklch(95% 0.007 79)"
+        ]
+      },
+      "slip-stamp": {
+        "role": "neutral",
+        "displayName": "Receipt Stamp Brown",
+        "canonical": "oklch(44.6% 0.083 82)",
+        "tonalRamp": [
+          "oklch(15% 0.017 82)",
+          "oklch(26% 0.055 82)",
+          "oklch(38% 0.083 82)",
+          "oklch(49% 0.083 82)",
+          "oklch(61% 0.083 82)",
+          "oklch(72% 0.083 82)",
+          "oklch(84% 0.055 82)",
+          "oklch(95% 0.017 82)"
+        ]
+      },
+      "error-on-counter": {
+        "role": "error",
+        "displayName": "Coral Error",
+        "canonical": "oklch(77.9% 0.101 36)",
+        "tonalRamp": [
+          "oklch(15% 0.020 36)",
+          "oklch(26% 0.066 36)",
+          "oklch(38% 0.101 36)",
+          "oklch(49% 0.101 36)",
+          "oklch(61% 0.101 36)",
+          "oklch(72% 0.101 36)",
+          "oklch(84% 0.066 36)",
+          "oklch(95% 0.020 36)"
+        ]
+      },
+      "error-on-slip": {
+        "role": "error",
+        "displayName": "Oxide Error",
+        "canonical": "oklch(48.4% 0.153 34)",
+        "tonalRamp": [
+          "oklch(15% 0.031 34)",
+          "oklch(26% 0.101 34)",
+          "oklch(38% 0.153 34)",
+          "oklch(49% 0.153 34)",
+          "oklch(61% 0.153 34)",
+          "oklch(72% 0.153 34)",
+          "oklch(84% 0.101 34)",
+          "oklch(95% 0.031 34)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Owner's name on the plaque and split-flap board letters."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Uppercase section titles inside the counter."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Employers, service names, project names, slip heading."
+      },
+      "numeral": {
+        "displayName": "Numeral",
+        "purpose": "Tabular rate-board figures."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Descriptions and task lists, capped at 60-70ch, dim parchment on dark."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Uppercase tracked field, plaque-row and tray labels."
+      }
+    },
+    "shadows": [
+      {
+        "name": "counter-cast",
+        "value": "0 24px 48px -16px rgb(0 0 0 / 0.7)",
+        "purpose": "Plaque and counter."
+      },
+      {
+        "name": "plaque-inlay",
+        "value": "inset 0 0 0 4px #15110b, inset 0 0 0 5px rgb(168 132 58 / 0.35)",
+        "purpose": "Engraved second rim inside the plaque."
+      },
+      {
+        "name": "glass-tray",
+        "value": "inset 0 1px 0 rgb(245 200 75 / 0.35), 0 18px 30px -18px rgb(0 0 0 / 0.9)",
+        "purpose": "Display trays, with a top gold gradient."
+      },
+      {
+        "name": "velvet-recess",
+        "value": "inset 0 2px 10px rgb(0 0 0 / 0.8)",
+        "purpose": "Skills tray."
+      },
+      {
+        "name": "paper-drop",
+        "value": "0 20px 40px -20px rgb(0 0 0 / 0.95)",
+        "purpose": "Message slip."
+      },
+      {
+        "name": "tag-drop",
+        "value": "inset 0 0 0 1px rgb(110 85 36 / 0.35), 0 10px 20px -12px rgb(0 0 0 / 0.9)",
+        "purpose": "Specialty tags."
+      },
+      {
+        "name": "gold-bevel",
+        "value": "inset 0 1px 0 rgb(255 255 255 / 0.45), inset 0 -2px 0 rgb(110 85 36 / 0.45), 0 8px 20px -8px rgb(245 200 75 / 0.45)",
+        "purpose": "Solid gold button only."
+      },
+      {
+        "name": "flap-hinge",
+        "value": "inset 0 1px 0 rgb(255 255 255 / 0.06), 0 2px 3px rgb(0 0 0 / 0.6)",
+        "purpose": "Each split-flap."
+      },
+      {
+        "name": "focus-ring",
+        "value": "outline: 2px solid #f5c84b; outline-offset: 3px",
+        "purpose": "Global :focus-visible."
+      },
+      {
+        "name": "input-focus",
+        "value": "0 0 0 3px rgb(245 200 75 / 0.18)",
+        "purpose": "Counter input focus ring."
+      }
+    ],
+    "motion": [
+      {
+        "name": "state",
+        "value": "200ms ease-out",
+        "purpose": "Color, border and background state changes."
+      },
+      {
+        "name": "tray-lift",
+        "value": "250ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Display tray 3px lift and rim change."
+      },
+      {
+        "name": "glass-sweep",
+        "value": "700ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Reflection sweep across tray glass on hover."
+      },
+      {
+        "name": "flap-tick",
+        "value": "45ms interval, letters land left to right",
+        "purpose": "Split-flap cascade on tab change only; skipped under reduced motion."
+      },
+      {
+        "name": "bar-pulse",
+        "value": "1s ease-in-out infinite, 0.2s stagger",
+        "purpose": "Loader bars."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "all animation/transition durations 0.01ms",
+        "purpose": "Global prefers-reduced-motion override."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "xl",
+        "value": "1280px"
+      },
+      {
+        "name": "2xl",
+        "value": "1536px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Gold Button",
+      "kind": "button",
+      "refersTo": "button-gold",
+      "description": "The one primary action per view (Download Resume / PDF).",
+      "html": "<button class=\"ds-btn-gold\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>Download Resume</button>",
+      "css": ".ds-btn-gold{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:48px;padding:0 20px;border:0;border-radius:4px;background:#f5c84b;color:#120e07;font-family:'Big Shoulders','Arial Narrow',sans-serif;font-weight:700;font-size:1.125rem;letter-spacing:.06em;text-transform:uppercase;cursor:pointer;box-shadow:inset 0 1px 0 rgb(255 255 255/.45),inset 0 -2px 0 rgb(110 85 36/.45),0 8px 20px -8px rgb(245 200 75/.45);transition:background-color 200ms ease-out,transform 200ms ease-out}.ds-btn-gold:hover{background:#ffd866}.ds-btn-gold:active{transform:translateY(1px)}.ds-btn-gold:focus-visible{outline:2px solid #f5c84b;outline-offset:3px}"
+    },
+    {
+      "name": "Ink Button",
+      "kind": "button",
+      "refersTo": "button-ink",
+      "description": "Submit action on parchment paper (the message slip).",
+      "html": "<div class=\"ds-paper\"><button class=\"ds-btn-ink\">Send message</button></div>",
+      "css": ".ds-paper{background:#f3e6c4;padding:20px;border-radius:3px}.ds-btn-ink{display:inline-flex;align-items:center;height:48px;padding:0 20px;border:0;border-radius:3px;background:#120e07;color:#f5c84b;font-family:'Big Shoulders','Arial Narrow',sans-serif;font-weight:700;font-size:1.125rem;letter-spacing:.06em;text-transform:uppercase;cursor:pointer;transition:background-color 200ms}.ds-btn-ink:hover{background:#000}.ds-btn-ink:focus-visible{outline:2px solid #f5c84b;outline-offset:3px}"
+    },
+    {
+      "name": "Rate Board Tabs",
+      "kind": "nav",
+      "refersTo": "tab-cell",
+      "description": "The four section tabs as board cells; current page fills gold.",
+      "html": "<nav class=\"ds-tabs\"><a href=\"#\" aria-current=\"page\" class=\"ds-tab\">About</a><a href=\"#\" class=\"ds-tab\">Resume</a><a href=\"#\" class=\"ds-tab\">Portfolio</a><a href=\"#\" class=\"ds-tab\">Contact</a></nav>",
+      "css": ".ds-tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:3px;background:#120e07;padding:12px}.ds-tab{display:flex;align-items:center;justify-content:center;height:44px;border-radius:3px;background:#15110b;border:1px solid rgb(110 85 36/.5);color:#b9a98a;font-family:'Big Shoulders','Arial Narrow',sans-serif;font-weight:600;font-size:1.125rem;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;transition:color 200ms,border-color 200ms}.ds-tab:hover{color:#f5c84b;border-color:#c9a24c}.ds-tab[aria-current=page]{background:#f5c84b;color:#120e07;border-color:#f5c84b}.ds-tab:focus-visible{outline:2px solid #f5c84b;outline-offset:3px}"
+    },
+    {
+      "name": "Split-Flap Title and Rate Cell",
+      "kind": "custom",
+      "refersTo": "flap",
+      "description": "Board header: one flap per letter with a hinge line, beside tabular rate figures.",
+      "html": "<div class=\"ds-board\"><div class=\"ds-flaps\"><span class=\"ds-flap\">A</span><span class=\"ds-flap\">B</span><span class=\"ds-flap\">O</span><span class=\"ds-flap\">U</span><span class=\"ds-flap\">T</span></div><dl class=\"ds-rate\"><dt>Frontend</dt><dd>5<span>yrs</span></dd></dl></div>",
+      "css": ".ds-board{display:flex;gap:32px;align-items:flex-end;background:#120e07;padding:28px 32px 16px;border-bottom:1px solid #8a6a2c;border-radius:6px 6px 0 0}.ds-flaps{display:flex;gap:3px}.ds-flap{position:relative;display:inline-flex;align-items:center;justify-content:center;width:2.4rem;height:3.4rem;border-radius:3px;background:#1e180f;color:#f5c84b;font-family:'Big Shoulders','Arial Narrow',sans-serif;font-weight:800;font-size:2.6rem;line-height:1;box-shadow:inset 0 1px 0 rgb(255 255 255/.06),0 2px 3px rgb(0 0 0/.6)}.ds-flap::after{content:'';position:absolute;left:0;right:0;top:50%;height:1px;background:rgb(0 0 0/.75)}.ds-rate{margin:0;display:flex;flex-direction:column;gap:2px;min-width:6.5rem;padding:8px 12px;background:#15110b;border:1px solid rgb(138 106 44/.45);border-radius:3px}.ds-rate dt{color:#b9a98a;font-family:'Bai Jamjuree',system-ui,sans-serif;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase}.ds-rate dd{margin:0;color:#f5c84b;font-family:'Big Shoulders','Arial Narrow',sans-serif;font-weight:800;font-size:1.65rem;line-height:1;font-variant-numeric:tabular-nums}.ds-rate dd span{color:#d4a53a;font-size:.875rem;font-weight:600;margin-left:2px}"
+    },
+    {
+      "name": "Specialty Tag",
+      "kind": "chip",
+      "refersTo": "tag",
+      "description": "Parchment label with a strict name / stack / text grid.",
+      "html": "<div class=\"ds-tag\"><span class=\"ds-tag-name\">Web3 Wallets</span><span class=\"ds-tag-stack\">Next.js · wagmi · viem</span><span class=\"ds-tag-text\">Wallet connect, balances and signing flows.</span></div>",
+      "css": ".ds-tag{display:grid;grid-template-rows:auto auto 1fr;gap:6px;max-width:280px;padding:14px 16px 16px;border-radius:3px;background:#f3e6c4;color:#120e07;box-shadow:inset 0 0 0 1px rgb(110 85 36/.35),0 10px 20px -12px rgb(0 0 0/.9)}.ds-tag-name{font-family:'Big Shoulders','Arial Narrow',sans-serif;font-weight:800;font-size:1.25rem;line-height:1.25;letter-spacing:.03em;text-transform:uppercase}.ds-tag-stack{border-bottom:1px dashed #8a6a2c;padding-bottom:8px;font-family:'Bai Jamjuree',system-ui,sans-serif;font-size:.75rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#6b4f12}.ds-tag-text{font-family:'Bai Jamjuree',system-ui,sans-serif;font-size:.875rem;line-height:1.625;color:#3d3220}"
+    },
+    {
+      "name": "Display Tray",
+      "kind": "card",
+      "refersTo": "display-tray",
+      "description": "Lit glass case for a portfolio piece; lifts and sweeps a reflection on hover.",
+      "html": "<a href=\"#\" class=\"ds-tray\"><div class=\"ds-glass\"></div><div class=\"ds-tray-tag\"><div><h3>Project Name</h3><p>example.com</p></div><span>Open</span></div></a>",
+      "css": ".ds-tray{display:block;width:320px;padding:10px;border-radius:4px;background:#120e07 linear-gradient(to bottom,rgb(245 200 75/.1),transparent 30%);border:1px solid #8a6a2c;box-shadow:inset 0 1px 0 rgb(245 200 75/.35),0 18px 30px -18px rgb(0 0 0/.9);text-decoration:none;transition:border-color 250ms ease-out,transform 250ms cubic-bezier(.16,1,.3,1)}.ds-tray:hover{border-color:#d4a53a;transform:translateY(-3px)}.ds-tray:focus-visible{outline:2px solid #f5c84b;outline-offset:3px}.ds-glass{position:relative;aspect-ratio:315/220;overflow:hidden;border-radius:2px;background:#1e180f}.ds-glass::after{content:'';position:absolute;inset:0;background:linear-gradient(115deg,transparent 35%,rgb(255 240 200/.14) 48%,transparent 60%);transform:translateX(-60%);transition:transform 700ms cubic-bezier(.16,1,.3,1)}.ds-tray:hover .ds-glass::after{transform:translateX(60%)}.ds-tray-tag{display:grid;grid-template-columns:1fr auto;align-items:end;gap:12px;padding:12px 6px 4px}.ds-tray-tag h3{margin:0;color:#f3e6c4;font-family:'Big Shoulders','Arial Narrow',sans-serif;font-weight:700;font-size:1.5rem;letter-spacing:.02em;transition:color 200ms}.ds-tray-tag p{margin:0;color:#b9a98a;font-family:'Bai Jamjuree',system-ui,sans-serif;font-size:.875rem}.ds-tray-tag span{color:#d4a53a;font-family:'Bai Jamjuree',system-ui,sans-serif;font-size:.875rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase}.ds-tray:hover h3,.ds-tray:hover .ds-tray-tag span{color:#f5c84b}"
+    },
+    {
+      "name": "Counter Input",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Ink well with brass rim on dark surfaces; gold rim and soft ring on focus.",
+      "html": "<label class=\"ds-field\"><span>Subject</span><input class=\"ds-input\" placeholder=\"Project inquiry\"></label>",
+      "css": ".ds-field{display:flex;flex-direction:column;gap:6px;max-width:320px}.ds-field span{color:#b9a98a;font-family:'Bai Jamjuree',system-ui,sans-serif;font-size:.75rem;letter-spacing:.08em;text-transform:uppercase}.ds-input{height:48px;padding:0 14px;border-radius:4px;border:1px solid #8a6a2c;background:#120e07;color:#f3e6c4;font-family:'Bai Jamjuree',system-ui,sans-serif;outline:none;transition:border-color 200ms}.ds-input::placeholder{color:rgb(185 169 138/.7)}.ds-input:hover{border-color:#c9a24c}.ds-input:focus{border-color:#f5c84b;box-shadow:0 0 0 3px rgb(245 200 75/.18)}"
+    },
+    {
+      "name": "Message Slip",
+      "kind": "custom",
+      "refersTo": "slip",
+      "description": "Contact form as a parchment receipt with underline fields.",
+      "html": "<form class=\"ds-slip\"><div class=\"ds-slip-head\"><h3>Message slip</h3><span>Replies by email</span></div><label class=\"ds-slip-field\"><span>Full name</span><input class=\"ds-slip-input\"></label></form>",
+      "css": ".ds-slip{max-width:420px;display:flex;flex-direction:column;gap:20px;padding:28px 32px 24px;border-radius:3px;background:#f3e6c4;color:#120e07;box-shadow:0 20px 40px -20px rgb(0 0 0/.95)}.ds-slip-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding-bottom:12px;border-bottom:2px dashed #8a6a2c}.ds-slip-head h3{margin:0;font-family:'Big Shoulders','Arial Narrow',sans-serif;font-weight:800;font-size:1.5rem;letter-spacing:.04em;text-transform:uppercase}.ds-slip-head span,.ds-slip-field span{font-family:'Bai Jamjuree',system-ui,sans-serif;font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:#5c4a26}.ds-slip-field{display:flex;flex-direction:column;gap:6px}.ds-slip-input{height:48px;padding:0 2px;border:0;border-bottom:1px solid #8a6a2c;border-radius:0;background:transparent;color:#120e07;font-family:'Bai Jamjuree',system-ui,sans-serif;outline:none;transition:border-color 200ms}.ds-slip-input:hover,.ds-slip-input:focus{border-color:#120e07}.ds-slip-input:focus{box-shadow:0 2px 0 0 #120e07}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Yaowarat Gold Counter",
+    "overview": "The site is a gold shop on Yaowarat Road after dark. A black lacquer counter carries a thin brass rim. A warm lamp hangs over it. The work sits in lit glass display trays, and every piece carries a small paper tag with its specifics. The profile is the shop's license plaque, the section header is a split-flap rate board, and the contact form is a paper receipt slip. Every surface is one of those objects. Nothing is a generic card.\n\nThe density is that of a shop counter: compact, framed and tactile. Fittings are rimmed in brass hairlines, and depth comes from real lighting cues: an inner top highlight on glass, a long soft shadow cast downward, a recessed inset on velvet trays. Hierarchy comes from the type scale alone. The condensed display face carries every name, number and heading in uppercase. The body face stays quiet in a dim parchment tone.\n\nThe system refuses the dark developer template: rounded charcoal cards with a single neon accent. Gold here is metal and light, never a glow.",
+    "keyCharacteristics": [
+      "Black lacquer surfaces, brass hairline rims, gold only for lit and active states.",
+      "Parchment paper objects (tags, receipt slip) sit on the dark counter as the light-surface counterpoint.",
+      "Condensed uppercase display type for names, headings and numerals; tabular figures on dates and rates.",
+      "Small, machined corners (2-6px). No pills, no soft blobs.",
+      "Lighting-based depth: inner highlights, downward cast shadows, inset trays."
+    ],
+    "rules": [
+      {
+        "name": "The Lit Gold Rule",
+        "body": "Pure yellow gold means \"lit, active or primary\". Use it for the one primary action, the current tab, board figures and hover or focus. Resting decoration uses gold leaf or brass, never gold-bright.",
+        "section": "colors"
+      },
+      {
+        "name": "The Brass Rim Rule",
+        "body": "Every dark fitting is closed by a 1px brass line. Its hover state polishes the rim to brass-light or gold, and leaves the fill alone.",
+        "section": "colors"
+      },
+      {
+        "name": "The Gold-Tone Rule",
+        "body": "Third-party brand marks in the skills tray are forced into the palette with a sepia filter: `grayscale(1) sepia(1) saturate(1.8) brightness(1.15)`. No foreign brand color appears on the counter.",
+        "section": "colors"
+      },
+      {
+        "name": "The Scale-Only Hierarchy Rule",
+        "body": "Hierarchy comes from size, weight and the switch between display and body faces. Do not add color fills, badges or boxes to signal importance.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tabular Figure Rule",
+        "body": "Any number a visitor compares, such as rates, years or durations, is set in tabular figures.",
+        "section": "typography"
+      },
+      {
+        "name": "The Lamp Overhead Rule",
+        "body": "Light comes from above. Highlights sit on top edges, and shadows fall downward with a negative spread. Never cast a shadow sideways or upward.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** close every dark fitting with a 1px brass rim, and polish the rim (not the fill) on hover.",
+      "**Do** keep gold-bright for lit, active and primary states, with one solid gold button per view.",
+      "**Do** set names, headings and figures in Big Shoulders, uppercase, with tabular figures for any compared number.",
+      "**Do** use parchment paper (tags, slip) for content the visitor should read as a label or a form, with brown receipt inks and dashed brass rules.",
+      "**Do** cast shadows downward with a negative spread, and put highlights on top edges.",
+      "**Do** tone third-party brand marks to gold with the sepia filter.",
+      "**Do** honor reduced motion: the stylesheet cuts every transition and animation, and the flap cascade is skipped."
+    ],
+    "donts": [
+      "**Don't** use rounded charcoal cards with a neon accent. That is the dev template this world replaces.",
+      "**Don't** go past a 6px corner radius, or use pills outside the loader bars.",
+      "**Don't** introduce hues outside black, gold, brass and parchment. Error inks are the only exception.",
+      "**Don't** use hard offset shadows, outer glows or sideways light.",
+      "**Don't** invent rate-board figures. Every number on the board must be backed by real content."
+    ]
+  }
+}

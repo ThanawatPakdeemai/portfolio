@@ -3,7 +3,6 @@ import { ReactElement } from "react";
 import { IAboutMe } from "@/features/aboutMe/interfaces/aboutme.interfaces";
 import Image from "next/image";
 
-const ZustandIcon = dynamic(() => import("@/icons/ZustandIcon"));
 const TypescriptIcon = dynamic(() => import("@/icons/TypescriptIcon"));
 const TailwindIcon = dynamic(() => import("@/icons/TailwindIcon"));
 const ReduxIcon = dynamic(() => import("@/icons/ReduxIcon"));
@@ -19,9 +18,9 @@ const DesignIcon = dynamic(() => import("@/icons/DesignIcon"));
 const ServerIcon = dynamic(() => import("@/icons/ServerIcon"));
 const AntDesignIcon = dynamic(() => import("@/icons/AntDesignIcon"));
 
-const width = "50px";
-const height = "50px";
-const fill = "#efc576";
+const width = "40px";
+const height = "40px";
+const fill = "currentColor";
 
 interface ISKills {
   icon: ReactElement;
@@ -32,7 +31,7 @@ const skillIconSize = 120;
 
 export const ABOUT_ME_DATA: IAboutMe[] = [
   {
-    title: "Ux/Ui Design",
+    title: "UX/UI Design",
     subTitle:
       "I have experience in designing beautiful and user-centric UX/UI that meets user requirements and expectations. I can create designs tailored to specific project needs while maintaining both aesthetics and functionality.",
     icon: <DesignIcon width={width} height={height} fill={fill} />,
@@ -57,6 +56,26 @@ export const ABOUT_ME_DATA: IAboutMe[] = [
   },
 ];
 
+export const SPECIALTIES_DATA: (Omit<IAboutMe, "icon"> & { stack: string })[] = [
+  {
+    title: "Web3 Wallet Auth",
+    stack: "MetaMask · NextAuth.js · NAKA",
+    subTitle:
+      "MetaMask sign-in with NextAuth.js, wired to the company's NAKA token data.",
+  },
+  {
+    title: "Crypto Rewards",
+    stack: "Deposit · Withdrawal · Gamification",
+    subTitle:
+      "Gamified reward features for cryptocurrency deposit and withdrawal transactions.",
+  },
+  {
+    title: "AI Prompt Platform",
+    stack: "Claude · Gemini · ChatGPT",
+    subTitle: "One platform that brings Claude, Gemini and ChatGPT together.",
+  },
+];
+
 export const SKILLS_DATA: ISKills[] = [
   {
     icon: <JavascriptIcon width={skillIconSize} height={skillIconSize} />,
@@ -71,7 +90,7 @@ export const SKILLS_DATA: ISKills[] = [
     name: "Tailwind CSS",
   },
   {
-    icon: <NextjsIcon width={skillIconSize} height={skillIconSize} />,
+    icon: <NextjsIcon className="wordmark" />,
     name: "Next.js",
   },
   {
@@ -80,10 +99,6 @@ export const SKILLS_DATA: ISKills[] = [
         src="/logo/logo-nextAuth.webp"
         width={skillIconSize}
         height={skillIconSize}
-        style={{
-          width: "100%",
-          height: "auto",
-        }}
         alt="next-auth"
       />
     ),
@@ -99,19 +114,11 @@ export const SKILLS_DATA: ISKills[] = [
         src="/logo/logo-zustand.webp"
         width={skillIconSize}
         height={skillIconSize}
-        style={{
-          width: "100%",
-          height: "auto",
-        }}
         alt="zustand"
       />
     ),
     name: "Zustand",
   },
-  // {
-  //   icon: <ZustandIcon width={skillIconSize} height={skillIconSize} />,
-  //   name: "Zustand",
-  // },
   {
     icon: <ReduxIcon width={skillIconSize} height={skillIconSize} />,
     name: "Redux",

@@ -1,32 +1,24 @@
-import dynamic from "next/dynamic";
-
-const Timeline = dynamic(() => import("@/components/ui/Timeline"));
-const DownloadIcon = dynamic(() => import("@/icons/DownloadIcon"));
+import Timeline from "@/components/ui/Timeline";
+import DownloadIcon from "@/icons/DownloadIcon";
 
 const ResumeDetail = () => {
   return (
-    <div className="p-6">
-      <div className="flex items-center justify-between">
-        <h2 className="font-Roboto_Slab text-3xl text-white">Resume</h2>
+    <div className="p-5 sm:p-8">
+      <div className="flex flex-wrap items-center justify-between gap-4">
+        <p className="text-parchment-dim max-w-[52ch]">
+          Five years shipping production frontends, from brand CMS sites to
+          Web3 wallets and AI tooling.
+        </p>
         <a
           href={"/document/Resume-ThanawatPakdeemai.pdf"}
           target="_blank"
-          // download="random_file.pdf"
           rel="noopener noreferrer"
+          className="btn-gold"
         >
-          <button className="btn-download group">
-            <DownloadIcon
-              width={20}
-              height={20}
-              className="text-yellow-primary group-hover:text-black-second"
-            />
-            <p className="group-hover:text-black-second hidden text-[clamp(0.75rem,2.5vw,1rem)] text-white min-[380px]:block min-[380px]:w-min min-[500px]:w-auto">
-              Download CV/Resume
-            </p>
-          </button>
+          <DownloadIcon width={20} height={20} aria-hidden="true" />
+          Download PDF
         </a>
       </div>
-      <span className="bg-yellow-primary my-4 inline-block h-1.5 w-21.25 rounded-xs"></span>
       <Timeline />
     </div>
   );
